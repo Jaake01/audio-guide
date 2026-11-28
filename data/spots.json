@@ -1832,8 +1832,8 @@
       }
     ],
     "audio": "audio/enoshima-escar.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-escar.webp",
+    "photo_credit": "Miyuki Meinaka / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Enoshima_Escar_2.jpg",
     "verified": false,
     "photo_source": "Enoshima_Escar_2.jpg",
     "duration": 55.4
@@ -1878,8 +1878,8 @@
       }
     ],
     "audio": "audio/enoshima-kodama-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-kodama-jinja.webp",
+    "photo_credit": "Lover of Romance take a photograph. / GFDL / https://commons.wikimedia.org/wiki/File:Kodama_Shrine.jpg",
     "verified": false,
     "photo_source": "Kodama_Shrine.jpg",
     "duration": 68.7
@@ -2019,8 +2019,8 @@
       }
     ],
     "audio": "audio/enoshima-chigogafuchi.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-chigogafuchi.webp",
+    "photo_credit": "Daderot / CC0 / https://commons.wikimedia.org/wiki/File:Chigogafuchi_-_Enoshima%2C_Japan_-_DSC07893.jpg",
     "verified": false,
     "photo_source": "Chigogafuchi - Enoshima, Japan - DSC07893.jpg",
     "duration": 81.0
@@ -2066,8 +2066,8 @@
       }
     ],
     "audio": "audio/enoshima-ryuren-no-kane.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-ryuren-no-kane.webp",
+    "photo_credit": "Guilhem Vellut from Annecy, France / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Locks_%40_Love_bell_%40_Enoshima_%2813897742046%29.jpg",
     "verified": false,
     "photo_source": "Locks @ Love bell @ Enoshima (13897742046).jpg",
     "duration": 69.1
@@ -2112,8 +2112,8 @@
       }
     ],
     "audio": "audio/enoshima-samuel-cocking-garden.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-samuel-cocking-garden.webp",
+    "photo_credit": "SuFlyer / CC0 / https://commons.wikimedia.org/wiki/File:Enoshima_Samuel_Cocking_Garden_from_the_Enoshima_Sea_Candle_%28Feb_2022%29.jpg",
     "verified": false,
     "photo_source": "Enoshima_Samuel_Cocking_Garden_from_the_Enoshima_Sea_Candle_(Feb_2022).jpg",
     "duration": 89.7
@@ -2162,8 +2162,8 @@
       }
     ],
     "audio": "audio/tsukiji-honganji.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/tsukiji-honganji.webp",
+    "photo_credit": "Kakidai / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:2019_Tsukiji_Honganji.jpg",
     "verified": false,
     "photo_source": "2019_Tsukiji_Honganji.jpg",
     "duration": 277.8
@@ -2579,8 +2579,8 @@
       }
     ],
     "audio": "audio/shimbashi-hibiya-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimbashi-hibiya-jinja.webp",
+    "photo_credit": "Higa4 / CC0 / https://commons.wikimedia.org/wiki/File:Hibiya_jinja%28Higashi-Shinbashi%2C_Minato%29_01.jpg",
     "verified": false,
     "photo_source": "Hibiya_jinja(Higashi-Shinbashi,_Minato)_01.jpg",
     "duration": 72.9
@@ -2661,8 +2661,8 @@
       }
     ],
     "audio": "audio/ningyocho-suitengu.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-suitengu.webp",
+    "photo_credit": "Immanuelle / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Haiden%2C_Suiten-g%C5%AB_1_%28cropped%29.jpg",
     "verified": false,
     "photo_source": "Haiden,_Suiten-gū_1_(cropped).jpg",
     "duration": 129.1
@@ -2855,21 +2855,24 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%9B%B7%E9%96%80",
           "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E5%AF%BA"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "再來講這個大燈籠。高三點九公尺、直徑三點三公尺，重量大約七百公斤。骨架是京都龜岡的竹子，外面貼了大約三百張福井縣產的和紙。\n它大約每十年換一個新的，從一九七一年開始都由京都的高橋提燈製作。好笑的是，它太大了，過不了高速公路的收費站，所以每次都要用大型特殊卡車，從京都走一般道路，花兩天才能運到東京。\n燈籠下面那個金屬圈的正面，有一塊寫著「松下電器」的金色銘牌，可以找找看。燈籠底部則是木雕。\n還有，燈籠不是一直掛著不動的。三社祭神轎要通過時，還有颱風快來的時候，燈籠會被收折起來。\n另外，江戸時代歌川廣重畫的雷門，燈籠上寫的竟然是「志ん橋」，也就是新橋。剛剛才從新橋過來，是不是很巧？",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%9B%B7%E9%96%80"
-        ]
+        ],
+        "start": 60.7
       }
     ],
     "audio": "audio/asakusa-kaminarimon.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "photo_source": "Senso-ji_Kaminarimon_201503a.jpg"
+    "photo_source": "Senso-ji_Kaminarimon_201503a.jpg",
+    "duration": 108.8
   },
   {
     "id": "asakusa-sensoji",
@@ -2890,21 +2893,24 @@
         "text": "淺草寺是東京都內最古老的寺廟，正式名稱是金龍山淺草寺，也叫淺草觀音。\n它的起源傳說是這樣的：六二八年，一對叫檜前濱成、竹成的漁夫兄弟，在隅田川捕魚時，網子撈起了一尊佛像。他們的主人土師中知出家，把自己家改成寺廟供奉這尊聖觀音，這就是淺草寺的開始。\n之後一位叫勝海的僧人，因為夢到觀音的指示，把本尊定為「祕佛」，不給人看。據說這尊觀音高只有一寸八分，大約五點五公分，是金色的。但因為是祕佛，到底長什麼樣子，沒有人知道。現在本堂裡給大家拜的，是代替祕佛的「御前立」觀音。\n一五九〇年德川家康進入江戸後，把淺草寺定為祈願所。後來寺廟兩次燒毀，第三代將軍家光出錢，一六四八年蓋了五重塔，一六四九年蓋了本堂。\n明治以後，淺草一直是平民的娛樂區，淺草寺就是它的象徵。關東大地震時淺草大部分都燒掉了，可是據記載，當地消防工頭指揮避難的民眾用水桶接力滅火，淺草寺只有部分建築被波及。可惜一九四五年三月十日的東京大空襲，還是把本堂和五重塔燒掉了，現在看到的是戰後重建的。\n一九五〇年，淺草寺從天台宗獨立出來，成立了聖觀音宗。還記得人形町那顆鐵觀音頭嗎？那間大觀音寺就是淺草寺的末寺。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E5%AF%BA"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "時間有點趕，淺草寺下午五點就關了，所以挑幾個重點。\n第一，仲見世通。從雷門到寶藏門大約二百五十公尺，起源是一六八五年左右，寺廟要附近居民幫忙打掃境內，交換條件是讓他們在這裡擺攤做生意。現在這些寺廟風格的店面，是關東大地震後一九二五年用鋼筋混凝土重建的。\n第二，寶藏門背面掛著兩隻巨大的草鞋，有驅魔的意思，用了兩千五百公斤的稻草，是山形縣村山市每十年做一次送來的。因為現在的稻子都改良得比較矮，村山市還要特地種比較高的老品種稻子來做草鞋。門兩邊的仁王像，據說其中一尊的模特兒是橫綱北之湖。\n第三，寶藏門從二〇〇七年開始用鈦金屬做屋瓦，是全日本第一個，後來本堂也換成鈦瓦了。\n第四，抽籤。淺草寺的籤有七種，從大吉到凶。抽到凶的話，綁在旁邊的架子上就好。據說凶的機率高達三成，所以抽到凶也不要太難過。\n還有一個冷知識：招財貓的發源地有很多說法，其中有記錄、實物和浮世繪佐證的，是淺草寺境內。據記載，一八五二年有老婆婆在境內三社權現的鳥居旁邊賣今戶燒的招財貓。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E5%AF%BA"
-        ]
+        ],
+        "start": 84.61
       }
     ],
     "audio": "audio/asakusa-sensoji.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-sensoji.webp",
+    "photo_credit": "Asturio Cantabrio / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Asakusa_Senso-ji_2021-12_ac_%282%29.jpg",
     "verified": false,
-    "photo_source": "Asakusa_Senso-ji_2021-12_ac_(2).jpg"
+    "photo_source": "Asakusa_Senso-ji_2021-12_ac_(2).jpg",
+    "duration": 156.9
   },
   {
     "id": "asakusa-jinja",
@@ -2926,7 +2932,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E7%A5%9E%E7%A4%BE",
           "https://hugkum.sho.jp/474383"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -2935,13 +2942,15 @@
           "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E7%A5%9E%E7%A4%BE",
           "https://hugkum.sho.jp/474383",
           "https://ja.wikipedia.org/wiki/%E9%9B%B7%E9%96%80"
-        ]
+        ],
+        "start": 53.81
       }
     ],
     "audio": "audio/asakusa-jinja.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 90.6
   },
   {
     "id": "asakusa-denboin-dori",
@@ -2962,21 +2971,24 @@
         "text": "這條跟仲見世通十字交叉的街，叫傳法院通。傳法院是淺草寺的本坊，就是住持辦公、生活的地方，這條商店街就排在它的門前。\n二戰之後，這一帶都是木板搭的路邊攤。一九七七年淺草公會堂完工、周邊整理的時候，才變成現在一間一間店面的商店街。二〇〇〇年代又重新整修，把街景改成江戸風格。\n逛的時候可以注意兩個地方：入口的門柱上，用的是淺草寺寶藏門真的用過的鬼瓦；店家的招牌也很講究，正面是店名，側面掛的是江戸時代商家流行的、做成商品形狀的招牌。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%BC%9D%E6%B3%95%E9%99%A2%E9%80%9A%E3%82%8A"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "不過這條街最近有一段很戲劇化的新聞。\n大約從二〇一四年開始，台東區說傳法院通西側「商榮會」的三十二間店，是蓋在區有的道路上，要求他們搬走。店家則說，這些店是當年的區長叫他們蓋的，怎麼可能自己隨便蓋在這裡。問題是，雙方都找不到當年怎麼蓋的資料，各說各話。\n二〇二一年店家發起連署，最後收集了一萬一千多份簽名交給區政府。可是同年十二月，區議會決定提告，正式鬧上法院。\n最後在二〇二五年十二月，雙方在東京地方法院和解：店家要在二〇二六年七月底以前拆掉建築、把道路恢復原狀，還要賠償八百萬日圓。\n所以你現在走的時候，西側那一段可能已經跟以前不一樣了，可以看看變成什麼樣子。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%BC%9D%E6%B3%95%E9%99%A2%E9%80%9A%E3%82%8A"
-        ]
+        ],
+        "start": 40.45
       }
     ],
     "audio": "audio/asakusa-denboin-dori.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "photo_source": "2015_Japon_(28730473466).jpg"
+    "photo_source": "2015_Japon_(28730473466).jpg",
+    "duration": 91.2
   },
   {
     "id": "asakusa-kamiya-bar",
@@ -2997,7 +3009,8 @@
         "text": "淺草站出口旁邊這棟老建築，就是神谷酒吧，被稱為日本最早的酒吧。\n一八八〇年，一位叫神谷傳兵衛的人在這裡開了一間「三河屋銘酒店」，店名來自他的老家三河，一開始是賣濁酒的。隔年開始賣進口葡萄酒，一八八二年開始做一種「速成白蘭地」，也就是後來的電氣白蘭。\n一九一二年，他把店裡改成西式裝潢，店名改成「神谷バー」。現在這棟建築是一九二一年蓋的，是淺草最古老的鋼筋混凝土建築，二〇一一年登錄為日本有形文化財。一樓是酒吧，二樓是西餐廳，三樓是日本料理。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%A5%9E%E8%B0%B7%E3%83%90%E3%83%BC"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -3006,13 +3019,15 @@
           "https://ja.wikipedia.org/wiki/%E7%A5%9E%E8%B0%B7%E3%83%90%E3%83%BC",
           "https://macaro-ni.jp/44413",
           "https://www.moneypost.jp/1433333"
-        ]
+        ],
+        "start": 38.05
       }
     ],
     "audio": "audio/asakusa-kamiya-bar.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 76.4
   },
   {
     "id": "asakusa-ryounkaku-site",
@@ -3033,20 +3048,23 @@
         "text": "這裡現在看起來很普通，但一百多年前，這裡矗立著當時日本最高的建築：凌雲閣，大家都叫它「淺草十二階」，十二層樓。\n它在一八九〇年完成，高約五十二公尺，名字的意思是「高到可以凌駕雲端」。設計者是英國工程師巴爾頓，十樓以下是紅磚，十一、十二樓是木造。一樓是入口，二到七樓是賣外國商品的商店，總共四十六間，八樓是休息室，十到十二樓是展望室，還有望遠鏡。\n開幕時大家說它是「日本的艾菲爾鐵塔」，因為巴黎的艾菲爾鐵塔前一年才剛開放，觀光客擠爆。\n它還裝了日本第一台電動電梯，從一樓到八樓。可是開幕當天就一直故障，隔年五月就停用了，還跟電力公司打起官司。日本的「電梯日」是十一月十日，就是來自當初報導的凌雲閣開幕日。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%87%8C%E9%9B%B2%E9%96%A3"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "電梯停用後，客人不想爬十二層樓梯，怎麼辦？經營者想了一招：在樓梯牆上貼滿從花街選出來的一百位藝妓的照片，讓大家邊爬邊看、還可以投票，這就是有名的「東京百美人」。網路上常說這是日本第一場選美，不過其實不是，之前就有類似的活動了。\n凌雲閣後來經營困難，明治末期客人越來越少。它的結局很悲慘：一九二三年九月一日關東大地震，建築從八樓的地方折斷倒塌。當時頂樓展望台附近大約有十二、三名遊客，除了一個人被廣告招牌勾住而獲救，其他人全部罹難。\n因為沒錢重建，同年九月二十三日，陸軍工兵隊用炸藥把它炸掉了，據說還有很多人跑來看。當時的報紙寫：「明治以來的名物，永遠從地面上消失了。」\n二〇一八年附近大樓施工時，還挖出了凌雲閣八角形的紅磚地基。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%87%8C%E9%9B%B2%E9%96%A3"
-        ]
+        ],
+        "start": 55.82
       }
     ],
     "audio": "audio/asakusa-ryounkaku-site.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 109.9
   },
   {
     "id": "ueno-ameyoko",
@@ -3067,20 +3085,23 @@
         "text": "歡迎來到阿美橫丁，日本人簡稱「阿美橫」。它是沿著 JR 上野站到御徒町站之間的高架橋，西側跟高架橋下大約五、六百公尺的商店街，大約有四百間店。\n這個名字有兩種說法。\n第一種是「糖果」。日文的糖果叫「飴」，念 ame。二戰剛結束時砂糖很難買到，有一群從中國撤回日本的人在這裡擺攤賣糖果，大受歡迎；也有人說是因為這裡排滿了賣番薯糖的店，所以叫「飴屋橫丁」，糖果店小巷。\n第二種是「美國」。日文的美國簡稱也是 ame。因為戰後這裡賣很多美國駐軍流出來的物資，所以叫「美國橫丁」。\n不管哪一個，這裡的起點都是戰後的黑市。這一帶原本是住宅區，因為附近有國鐵的變電所，戰爭時為了避免空襲波及，房子被強制拆除，後來東京大空襲又把周圍燒成一片焦土。戰後就出現了一大堆木板屋、攤販跟黑市。\n一九四六年五月，五百名武裝警察出動取締黑市。之後上野警察署和台東區役所實在管不動，就拜託附近一位叫近藤廣吉的商人，在現在阿美橫中心大樓那個三角地帶，蓋了一個收容八十間店的「近藤市場」，把來路不明的人排除掉，阿美橫才慢慢變成正常的商店街。\n上野站以前是北關東、東北地區進東京的大門。那些地方的人帶米和蔬菜來東京賣，回去時就順便買家鄉缺乏的糖果，所以糖果店一間接一間開。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%A4%E6%A8%AA%E4%B8%81"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "逛阿美橫有幾個小知識。\n第一，你會看到很多店掛著「閉店大拍賣」，但其實是天天閉店、天天拍賣，是一種營造叫賣氣氛的手法。\n第二，魚店老闆用沙啞的嗓門喊著「鮭魚、鮪魚一千日圓！」的時候，通常就是在打折。其他東西大多照標價賣，你殺價他也不太理你。不過接近傍晚的時候，會開始把賣剩的東西拍賣出清，你這個時間來剛好。\n第三，每到年底，這裡會擠滿買過年食材的人。平常一天大約十萬人，年底一天可以多到五十萬人，平常十分鐘走完的路要走幾十分鐘，日本電視台每年都會來轉播，是年末的風景之一。\n另外，二〇一三年很紅的晨間劇《小海女》裡，偶像團體「阿美橫女學園」的練習場就是阿美橫中心大樓。最近外國人開的店也越來越多，二〇一五年已經大約有四十間，阿美橫的混雜感，本來就是從黑市時代延續下來的。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%A4%E6%A8%AA%E4%B8%81"
-        ]
+        ],
+        "start": 94.06
       }
     ],
     "audio": "audio/ueno-ameyoko.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 146.9
   },
   {
     "id": "ueno-saigo-statue",
@@ -3101,20 +3122,23 @@
         "text": "這尊就是「上野的西鄉先生」，西鄉隆盛的銅像。\n西鄉隆盛是明治維新的大功臣，可是後來在一八七七年的西南戰爭中，帶頭起兵反抗新政府，戰敗身亡，變成了「逆賊」。一直到一八八九年頒布大日本帝國憲法時的大赦，他的污名才被洗清。於是薩摩出身的人開始籌錢蓋銅像，宮內省出了五百日圓，再加上全國兩萬五千多人捐款。\n一八九八年十二月十八日，西鄉過世二十一年後，銅像終於揭幕。作者是雕刻家高村光雲，旁邊的狗是後藤貞行做的。\n銅像高三百七十點一公分。你從正面看會覺得頭有點大，那是故意的，因為大家都是從腳下往上看，用透視算好讓它看起來比例剛好，不是西鄉本人真的頭很大。\n其實西鄉隆盛連一張可靠的照片都沒有留下來，所以製作時參考了義大利畫家奇索內畫的肖像，再一個一個去問認識西鄉的人跟親戚，石膏像、木雕改了好幾次才完成。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B%E5%83%8F"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "這尊銅像的八卦超多。\n第一，很多人以為他在遛狗，其實不是，他是腰上插著捕兔子的草繩陷阱，帶著狗去山裡打獵。據說一開始想做騎馬穿軍服的樣子，但錢不夠；後來改成穿大將服站著，模型都做好了，又被「某方面」強烈反對。一般認為是因為他是逆賊，不適合穿軍服。最後就變成這個便服打獵的樣子。\n第二，揭幕典禮那天，西鄉的太太糸子看了銅像，脫口說出：「我家老公才不是這樣的人！」結果被西鄉的弟弟西鄉從道制止。據說她是覺得穿成這樣在大家面前太隨便了。\n第三，旁邊這隻狗。西鄉最愛的是一隻叫 Tsun 的母薩摩犬，可是做銅像時牠已經死了，所以改用海軍中將仁禮景範的公狗 Sawa 當模特兒，結果做成了公狗。\n第四，銅像蓋好後還流行過一個奇怪的習俗：拿紙團丟西鄉，據說打中鼻子就會出人頭地。看不下去的鹿兒島縣人會只好自願來打掃。關東大地震時，這尊銅像還被拿來當貼尋人啟事的布告欄。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B%E5%83%8F"
-        ]
+        ],
+        "start": 60.37
       }
     ],
     "audio": "audio/ueno-saigo-statue.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 127.5
   },
   {
     "id": "ueno-shinobazu-pond",
@@ -3135,20 +3159,23 @@
         "text": "這裡是上野公園南邊的不忍池，周長大約兩公里。\n很久很久以前，大約繩文時代，這裡其實是東京灣的海灣。後來海岸線往外退，這裡被留下來，變成了池塘。\n名字的由來有好幾種說法。池子中間弁天島上的石碑說，是因為以前上野台地和本鄉台地之間叫「忍之丘」。也有人說是周圍長滿竹子；還有一個比較浪漫的說法，說是男女偷偷在這裡約會，所以叫「不忍」。\n一六二五年，江戸幕府蓋了寬永寺，比照京都比叡山延曆寺的位置，放在江戸城的鬼門方向。開山的天海和尚把不忍池當作琵琶湖，模仿琵琶湖裡的竹生島，在池子中間築了弁天島，蓋了弁天堂。江戸時代這裡的蓮花很有名，茶店還賣蓮葉飯，嫩蓮藕要獻給將軍家。\n一八六八年，上野發生了彰義隊和新政府軍的上野戰爭。有一種說法是，那天早上官軍打出的一發砲彈落進不忍池，激起水花，就是戰鬥開始的信號。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%BF%8D%E6%B1%A0"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "不忍池後來的變化也很誇張。\n一九二九年築堤把池子分成幾塊，現在分成蓮花池、划船池，還有上野動物園裡的鸕鶿池。一九三一年開始出租小船，一直到現在。\n戰後糧食不夠的時候，池水還被抽乾過一段時間，變成稻田，第一年收成了兩百袋米。\n一九六七年，旁邊的地下鐵千代田線在施工，隔開池子和工地的柵欄塌了，大約三萬噸的池水灌進隧道裡。還好很快就修好，幾天後又把水放回去。\n二〇二五年十一月，這裡還辦了上野第一場無人機表演。\n現在是冬天晚上，蓮花池應該只剩枯掉的蓮葉，不過從池邊看上野的夜景也很不錯。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%BF%8D%E6%B1%A0"
-        ]
+        ],
+        "start": 63.33
       }
     ],
     "audio": "audio/ueno-shinobazu-pond.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 105.4
   },
   {
     "id": "ueno-shitamachi-museum",
@@ -3169,13 +3196,15 @@
         "text": "不忍池旁邊這棟建築，是台東區立的下町風俗資料館。二〇二三年四月它關門整修，改名成「下町博物館」，日文是「したまちミュージアム」，二〇二五年三月重新開放。\n明治、大正時代的下町還留著江戸的味道，可是一九二三年關東大地震、一九四五年的戰火，幾乎把這些全部抹掉了。戰後又為了一九六四年東京奧運大力開發，街景完全變了樣。一九六〇年代開始有人擔心老下町的文化要消失了，大家從台東區內外捐了很多資料，一九八〇年十月一日，這間資料館開館。\n一樓重現了大正時代的下町街道：有後巷的長屋、共用的水井，長屋裡有柑仔店和做銅器的店，面向大街的是一間做木屐帶子的批發商。展品幾乎都是當時真的用過的東西，還有舊電話亭和人力車。二樓可以玩陀螺、劍玉這些古早童玩，還有錢湯的櫃台，裡面還重現了昭和十年到三十年代的民家。\n不過要提醒你，這裡下午四點半就關門了，我們今天到上野已經是晚上，所以只能從外面看看。如果你之後還有機會來上野，可以白天再來。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%BA%E9%A2%A8%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/ueno-shitamachi-museum.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 67.4
   },
   {
     "id": "ueno-suzumoto-engeijo",
@@ -3196,21 +3225,24 @@
         "text": "上野廣小路旁邊這棟大樓，是鈴本演芸場，東京專門演落語的「寄席」之一。落語是日本傳統的說故事表演，有點像單口相聲。\n它的歷史可以追溯到一八五七年，現在老闆的祖先在上野廣小路開了一間說書的場子，叫「本牧亭」。明治維新後規定平民都要有姓氏，他們一家就姓了鈴木。\n後來據說是附近有宗教信徒大聲念經，聲音都傳進場子裡，生意做不下去。初代老闆想了一招：把本牧亭關掉，另外開一間演落語和雜藝的場子，名字取「鈴木」的鈴加上「本牧」的本，就叫「鈴本亭」。關東大地震後搬到現在這個位置。\n入口售票處的上面是一座太鼓櫓，開演前和散場後，年輕的前座落語家會在這裡打太鼓，晚上經過剛好可以聽聽看。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%AC%E6%BC%94%E8%8A%B8%E5%A0%B4"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "鈴本演芸場有一個很有名的八卦：它跟另一個落語團體絕交了。\n東京的落語家主要分屬兩個團體：落語協會和落語藝術協會。以前東京的寄席都是兩個協會輪流演出，每十天換一次，鈴本也一樣。\n一九八三年上半年鈴本虧錢了，分析數據後發現，藝術協會的場次觀眾和營收都比落語協會差一截。老闆就向藝術協會提議：以後你們的場次，混一些落語協會的人一起演。\n藝術協會不太高興，一直拖延，雙方開始談條件，要派幾個人、出場費怎麼分，越談越僵。結果一九八四年九月之後，藝術協會就再也沒有在鈴本演出過，到現在鈴本實際上就是落語協會專用的寄席，在東京的寄席裡是唯一一間。\n如果你有興趣，晚上的場次有時還在演，可以看一下門口的節目表。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%AC%E6%BC%94%E8%8A%B8%E5%A0%B4"
-        ]
+        ],
+        "start": 45.32
       }
     ],
     "audio": "audio/ueno-suzumoto-engeijo.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "photo_source": "Suzumoto_engeijo.jpg"
+    "photo_source": "Suzumoto_engeijo.jpg",
+    "duration": 91.7
   },
   {
     "id": "kokyo-nijubashi",
@@ -3231,20 +3263,23 @@
         "text": "早安！今天從皇居開始。你眼前這個景色，就是明信片上最常出現的「二重橋」。\n不過先考你一題：你看到的是兩座橋，前面那座有兩個圓拱的石橋，跟後面那座鐵橋，哪一座才是二重橋？\n答案是：後面那座鐵橋。前面的石橋因為有兩個拱，看起來像眼鏡，所以俗稱「眼鏡橋」，很多人以為它就是二重橋，連戰前的書都常常用石橋的照片。但嚴格來說，二重橋指的是後面的「正門鐵橋」。\n那為什麼叫「二重」？很多人以為是「同一條護城河上前後兩座橋重疊，所以叫二重橋」，其實這個解釋不正確。\n真正的原因在江戸時代。後面鐵橋的位置，以前是江戸城西之丸的「下乘橋」，是一座木橋。因為護城河很深，沒辦法在中間立橋墩，所以把橋桁做成上下兩層來加強，才能跨那麼長的距離。用現在的說法，就是木造桁架橋。橋桁是二重的，所以叫二重橋。\n一八八八年，這座木橋換成德國人設計、在德國鑄造的鐵橋，橋的構造就不再是兩層了。一九六四年蓋新宮殿之前，又照同樣的設計換成現在的鋼鐵橋。前面的石橋則是一八八七年用花崗岩蓋的。\n其實「二重橋」本來就不是正式名稱，只是大家習慣的叫法。宮內廳也說，它指的是正門鐵橋，但也可以當作兩座橋的總稱。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%87%8D%E6%A9%8B"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "平常一般人是不能走過二重橋的，正門有皇宮警察的儀仗隊守著。只有新年和天皇生日的一般參賀時，正門才會打開讓大家走進去。\n這裡也發生過悲劇。一九五四年一月二日的新年參賀，人太多了，民眾在橋上推擠跌倒，造成十六人死亡，叫「二重橋事件」。不過嚴格來說，這些事件都發生在前面那座石橋，不是真正的二重橋。\n拍完照之後，往大手門走大約十分鐘，就可以進皇居東御苑了。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%87%8D%E6%A9%8B"
-        ]
+        ],
+        "start": 88.63
       }
     ],
     "audio": "audio/kokyo-nijubashi.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 119.1
   },
   {
     "id": "kokyo-sakuradamon",
@@ -3265,7 +3300,8 @@
         "text": "這座門叫櫻田門，以前是江戸城內郭的城門之一，在城的西南邊。因為它是往小田原方向的道路起點，以前也叫「小田原口」。\n它的構造很值得看：外面是一道比較矮的高麗門，進去之後轉個直角，才是上面有櫓的渡櫓門，中間圍出一個方形的廣場，叫「枡形」。敵人衝進來會被困在這個四方形裡，從上面和三面一起攻擊。櫻田門的枡形大約二十七乘三十八公尺，為了防守西之丸，做得特別大。\n門周圍的石垣是一六二〇年由仙台藩的伊達政宗等大名蓋的。一六三六年改成現在這種枡形門，現在的建築大約是一六六三年蓋的，是國家重要文化財。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E9%96%80"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -3273,14 +3309,16 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E9%96%80%E5%A4%96%E3%81%AE%E5%A4%89",
           "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E9%96%80"
-        ]
+        ],
+        "start": 40.92
       }
     ],
     "audio": "audio/kokyo-sakuradamon.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "photo_source": "Sakuradamon01s3200.jpg"
+    "photo_source": "Sakuradamon01s3200.jpg",
+    "duration": 116.3
   },
   {
     "id": "kokyo-kusunoki-statue",
@@ -3304,13 +3342,15 @@
           "https://tabi-mag.jp/tk1546/",
           "https://tabi-mag.jp/bronzestatue-tokyobig3/",
           "https://www.env.go.jp/garden/kokyogaien/5_album/a01/a06.html"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-kusunoki-statue.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 64.1
   },
   {
     "id": "kokyo-otemon",
