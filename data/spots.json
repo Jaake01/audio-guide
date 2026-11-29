@@ -2829,8 +2829,8 @@
       }
     ],
     "audio": "audio/ningyocho-okannonji.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-okannonji.webp",
+    "photo_credit": "tak1701d / GFDL / https://commons.wikimedia.org/wiki/File:Ningyocho_Okannon-ji_02.jpg",
     "verified": false,
     "photo_source": "Ningyocho_Okannon-ji_02.jpg",
     "duration": 74.9
@@ -2868,8 +2868,8 @@
       }
     ],
     "audio": "audio/asakusa-kaminarimon.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-kaminarimon.webp",
+    "photo_credit": "Tak1701d / GFDL / https://commons.wikimedia.org/wiki/File:Senso-ji_Kaminarimon_201503a.jpg",
     "verified": false,
     "photo_source": "Senso-ji_Kaminarimon_201503a.jpg",
     "duration": 108.8
@@ -2984,8 +2984,8 @@
       }
     ],
     "audio": "audio/asakusa-denboin-dori.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-denboin-dori.webp",
+    "photo_credit": "thierrytutin / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:2015_Japon_%2828730473466%29.jpg",
     "verified": false,
     "photo_source": "2015_Japon_(28730473466).jpg",
     "duration": 91.2
@@ -3238,8 +3238,8 @@
       }
     ],
     "audio": "audio/ueno-suzumoto-engeijo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ueno-suzumoto-engeijo.webp",
+    "photo_credit": "User:Kentin / GFDL / https://commons.wikimedia.org/wiki/File:Suzumoto_engeijo.jpg",
     "verified": false,
     "photo_source": "Suzumoto_engeijo.jpg",
     "duration": 91.7
@@ -3314,8 +3314,8 @@
       }
     ],
     "audio": "audio/kokyo-sakuradamon.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-sakuradamon.webp",
+    "photo_credit": "663highland / GFDL / https://commons.wikimedia.org/wiki/File:Sakuradamon01s3200.jpg",
     "verified": false,
     "photo_source": "Sakuradamon01s3200.jpg",
     "duration": 116.3
@@ -3374,14 +3374,16 @@
           "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%89%8B%E9%96%80",
           "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00483.html"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-otemon.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-otemon.webp",
+    "photo_credit": "Kiyotaka Katsuragi / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:EdoCastle_OteMon2016.jpg",
     "verified": false,
-    "photo_source": "EdoCastle_OteMon2016.jpg"
+    "photo_source": "EdoCastle_OteMon2016.jpg",
+    "duration": 64.6
   },
   {
     "id": "kokyo-hyakunin-bansho",
@@ -3402,13 +3404,15 @@
         "text": "這棟長長的木造建築，叫百人番所，「番所」就是警衛室。\n它守的是通往本丸和二之丸的大手三之門。負責守衛的是「鐵砲百人組」，由甲賀組、伊賀組、根來組和二十五騎組組成，一百名同心，也就是下級武士，白天晚上輪班看守。\n甲賀和伊賀，就是大家熟悉的忍者之鄉。所以如果你想像這裡以前有一百個忍者輪班站崗，好像也不算太誇張，不過他們在這裡的正式身分是鐵砲隊。\n東御苑裡還有另外兩個番所。入口附近的「同心番所」，是監視進城大名隨從的地方。以前番所前面有一座橋，除了御三家以外，所有大名和官員都要在這裡下轎，用走的進本丸。往裡面走還有一個「大番所」，守衛通往本丸的中之門，是最後一道關卡，據說是由地位比較高的與力和同心守衛。\n所以想像一下，以前的大名要見將軍，得一道一道門走上去，被看守一層一層地盯著，壓力應該不小。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-hyakunin-bansho.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 61.1
   },
   {
     "id": "kokyo-ninomaru-garden",
@@ -3432,13 +3436,15 @@
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
           "https://tabi-mag.jp/tk0251/",
           "https://www.mlit.go.jp/tagengo-db/H30-00479.html"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-ninomaru-garden.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 77.2
   },
   {
     "id": "kokyo-fujimi-yagura",
@@ -3460,13 +3466,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91",
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-fujimi-yagura.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 54.1
   },
   {
     "id": "kokyo-matsu-no-oroka",
@@ -3489,7 +3497,8 @@
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B9%8B%E5%A4%A7%E5%BB%8A%E4%B8%8B",
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
           "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E4%BA%8B%E4%BB%B6"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -3498,14 +3507,16 @@
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B9%8B%E5%A4%A7%E5%BB%8A%E4%B8%8B",
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
           "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91"
-        ]
+        ],
+        "start": 61.43
       }
     ],
     "audio": "audio/kokyo-matsu-no-oroka.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-matsu-no-oroka.webp",
+    "photo_credit": "Gryffindor / CC BY 3.0 / https://commons.wikimedia.org/wiki/File:Ohiroma_Honmaru_Edo_Castle_3.JPG",
     "verified": false,
-    "photo_source": "Ohiroma_Honmaru_Edo_Castle_3.JPG"
+    "photo_source": "Ohiroma_Honmaru_Edo_Castle_3.JPG",
+    "duration": 97.3
   },
   {
     "id": "kokyo-ooku-site",
@@ -3526,20 +3537,23 @@
         "text": "眼前這片大草坪，以前是江戸城本丸御殿，靠北邊天守台這一側，就是傳說中的「大奧」。\n大奧就是將軍的後宮，住著將軍的夫人、側室、孩子，還有服侍她們的女中。為了守護將軍家的血統，原則上男人禁止進入，除了將軍之外，只有負責健康的御典醫可以特別進去。\n本丸御殿分成三塊：辦公和儀式的「表」、將軍日常生活的「中奧」，還有「大奧」。表和中奧是連在一起的，但大奧跟它們之間用銅牆隔開，唯一的通道叫「御鈴廊下」。將軍要進大奧時，會拉一條掛著鈴鐺的繩子，鈴聲一響，裡面的人就打開門鎖。\n大奧裡面有一個出入口叫「七口」，因為在七刻，也就是下午四點左右就會關門，所以叫這個名字。女中們住在兩層樓的長屋「長局」裡，依身分高低分配到不同的棟。\n女中們進大奧服務之前，都要簽一份誓書，保證「大奧裡的任何事都不對外洩漏」。這個規定執行得很徹底，所以到現在大奧裡的實際情況，還有很多地方不清楚。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A5%A5"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "到了幕末，大奧也捲進了政治。第十三代將軍家定的繼承人之爭，兩派人馬都在大奧拉攏人脈，其中一派就是透過家定的正室篤姬去影響將軍。\n一八六八年，鳥羽伏見之戰後新政府要討伐德川慶喜，篤姬也就是天璋院，和第十四代將軍家茂的妻子、皇女和宮，分別寫信向薩摩藩和朝廷求情，請求饒過慶喜。同年四月，江戸城開城前，她們分別搬出了大奧。\n本丸御殿總共燒掉過五次，一八六三年最後一次燒掉之後就沒有再蓋了，所以現在只剩這片草坪。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A5%A5"
-        ]
+        ],
+        "start": 63.63
       }
     ],
     "audio": "audio/kokyo-ooku-site.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 98.8
   },
   {
     "id": "kokyo-tenshudai",
@@ -3562,14 +3576,16 @@
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
           "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91",
           "https://serai.jp/hobby/1167066"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-tenshudai.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-tenshudai.webp",
+    "photo_credit": "Balon Greyjoy / CC0 / https://commons.wikimedia.org/wiki/File:20181124_Edo_Castle_Ruins-3.jpg",
     "verified": false,
-    "photo_source": "20181124_Edo_Castle_Ruins-3.jpg"
+    "photo_source": "20181124_Edo_Castle_Ruins-3.jpg",
+    "duration": 83.5
   },
   {
     "id": "kokyo-bairinzaka",
@@ -3591,13 +3607,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%9E%97%E5%9D%82",
           "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-bairinzaka.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 53.0
   },
   {
     "id": "kokyo-kitahanebashimon",
@@ -3618,14 +3636,16 @@
         "text": "我們要從北桔橋門出東御苑了。\n「桔橋」就是可以拉起來的吊橋。這座門一進去正對面就是天守，是江戸城北邊防守最重要的地方，所以橋做成可以把一端拉起來的跳橋，萬一有敵人，把橋拉起來就過不來了。據說江戸時代，這座橋幾乎都是拉起來的狀態。現在門的柱子上，還留著據說是當年掛滑車、用來拉橋的金屬零件，可以找找看。\n現在你走的這裡，其實大部分是分隔東邊平川濠和西邊乾濠的土堤，真正是橋的部分，只有入口那短短五、六公尺。\n回頭看一下門旁邊的石垣，這裡用的是「土壘式石垣」。土壘在關東、東北這些東國的城很常見，因為這一帶不太容易拿到做石垣的石頭。\n出了門，往北之丸公園走，就會慢慢往九段下去了。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A1%94%E6%A9%8B%E9%96%80"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kokyo-kitahanebashimon.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-kitahanebashimon.webp",
+    "photo_credit": "山村のん太 / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:IMG_E1546_kitahane.jpg",
     "verified": false,
-    "photo_source": "IMG_E1546_kitahane.jpg"
+    "photo_source": "IMG_E1546_kitahane.jpg",
+    "duration": 51.7
   },
   {
     "id": "kudanshita-kitanomaru-park",
@@ -3646,7 +3666,8 @@
         "text": "出了北桔橋門，我們走進北之丸公園。名字很直白，這裡以前就是江戸城的「北之丸」。\n它的身世轉了好幾手。太田道灌築城的時候，這裡是關東守護神築土神社，以前叫田安明神的所在地。德川家康來了之後，這裡變成關東代官內藤清成等人的宅邸，所以以前叫「代官町」，現在首都高速道路的「代官町」出入口還留著這個名字。\n後來德川忠長、德川綱重這些將軍家的人在這裡住過。明曆大火之後，這裡變成防火用的空地。第八代將軍德川吉宗時代，御三卿的田安家在一七三一年、清水家在一七五九年，在這裡蓋了宅邸。等一下會經過的田安門、清水門，名字就是從這裡來的。\n明治維新之後，這裡變成近衛師團的軍營。戰後一九四六年決定把皇居周圍整理成綠地，拆掉了大部分的舊軍營，後來才成為國民公園。以前近衛師團司令部的紅磚建築被保留下來，改成東京國立近代美術館工藝館，不過工藝館二〇二〇年搬到金澤去了。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%8C%97%E3%81%AE%E4%B8%B8%E5%85%AC%E5%9C%92"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -3655,13 +3676,15 @@
           "https://ja.wikipedia.org/wiki/%E5%8C%97%E3%81%AE%E4%B8%B8%E5%85%AC%E5%9C%92",
           "https://www.jma.go.jp/jma/kishou/know/kansoku/info/20141202_tokyo_rojo.html",
           "https://www.jma.go.jp/jma/press/1410/03b/20141003_tokyo_rojo.html"
-        ]
+        ],
+        "start": 64.51
       }
     ],
     "audio": "audio/kudanshita-kitanomaru-park.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 111.8
   },
   {
     "id": "kudanshita-budokan",
@@ -3682,7 +3705,8 @@
         "text": "這棟有著八角形大屋頂的建築，就是日本武道館。\n故事從一九六一年開始。那年柔道被選為一九六四年東京奧運的正式項目，愛好柔道的國會議員組成了「國會議員柔道聯盟」，會長是讀賣新聞的老闆、眾議員正力松太郎。他在成立大會上說，要在東京市中心蓋一座「世界引以為傲的武道大殿堂」。\n這個構想很罕見地得到跨黨派支持，從眾議院議長、總理大臣池田勇人，到社會黨、民社黨，甚至日本共產黨的領導人，總共五百二十五位議員都簽了名。一九六二年財團法人日本武道館成立，地點換了好幾次，最後決定在北之丸。從動工到完工只花了十一個月，一九六四年十月三日開館，奧運就在這裡舉行柔道比賽。\n設計師是山田守，據說建築的外型參考了奈良法隆寺的夢殿，也是一個八角形的建築。你看屋頂最上面那顆像洋蔥的金色裝飾，叫「擬寶珠」，高三點三五公尺、直徑五點一五公尺。\n現在這裡除了柔道、劍道、弓道、相撲這些武道比賽，也是演唱會、大學入學典禮、畢業典禮的場地。每年八月十五日的全國戰沒者追悼式也在這裡舉行。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -3691,14 +3715,16 @@
           "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8",
           "https://www.nippon.com/ja/japan-topics/today06302/",
           "https://president.jp/articles/-/53224"
-        ]
+        ],
+        "start": 78.42
       }
     ],
     "audio": "audio/kudanshita-budokan.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kudanshita-budokan.webp",
+    "photo_credit": "Wiiii / GFDL / https://commons.wikimedia.org/wiki/File:Nippon_Budokan_2010.jpg",
     "verified": false,
-    "photo_source": "Nippon_Budokan_2010.jpg"
+    "photo_source": "Nippon_Budokan_2010.jpg",
+    "duration": 135.9
   },
   {
     "id": "kudanshita-tayasumon",
@@ -3719,13 +3745,15 @@
         "text": "這座門叫田安門，是江戸城留下來的城門之一，就在武道館旁邊，很多人去看演唱會都會從這裡走進去，但不一定知道它是國家重要文化財。\n它的構造跟櫻田門一樣是「枡形門」：朝北的高麗門，加上往西轉直角的櫓門。正確的建造年代不清楚，但高麗門門扉的金屬零件上刻著年份，所以推測是一六三六年蓋的。\n名字的由來是：門內這一帶以前是農民的土地，叫「田安台」，那裡有一間「田安大明神」，就是現在的築土神社，所以叫田安門。以前這一帶也叫「田安口」「飯田口」，據說有一條通往上州，也就是現在群馬縣方向的路。\n後來第八代將軍吉宗讓次子德川宗武在門內蓋了宅邸，創立了「田安家」，名字也是從這座門來的。有趣的是，後來推動「寬政改革」的老中松平定信，就是宗武的第七個兒子，在這裡出生。\n江戸城留下來的建築裡，不歸宮內廳管理的田安門、清水門和外櫻田門這三座，都是國家重要文化財。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%AE%89%E9%96%80"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kudanshita-tayasumon.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 60.3
   },
   {
     "id": "kudanshita-shimizumon",
@@ -3746,20 +3774,23 @@
         "text": "清水門是北之丸東邊的城門，也是國家重要文化財。構造一樣是枡形門：朝東的高麗門，加上往南轉直角的櫓門。\n名字的由來是：中世紀這附近據說有一間清水寺。江戸時代這裡被併進江戸城，成了北之丸的出入口。\n它的建造年代也不確定，但一六〇七年北之丸有施工的紀錄，推測大約是那時候蓋的。一六二四年由廣島藩主淺野長晟改建，明曆大火後一六五八年又修過。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E9%96%80"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
         "text": "清水門有一段令人鼻酸的故事。\n明治以後，北之丸是近衛步兵聯隊的駐地。一九〇四年日俄戰爭，近衛步兵第一聯隊從這座門出發，搭上運兵船「常陸丸」準備出征。可是常陸丸在玄界灘被俄國軍艦攻擊沉沒了。\n從此以後，清水門就變成了「不開之門」，一直關著。直到一九六四年東京奧運前整修，才又開放讓人通行。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E9%96%80"
-        ]
+        ],
+        "start": 27.92
       }
     ],
     "audio": "audio/kudanshita-shimizumon.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 53.4
   },
   {
     "id": "kudanshita-chidorigafuchi",
