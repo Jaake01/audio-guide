@@ -3811,13 +3811,15 @@
         "text": "田安門旁邊、皇居西北側這條長長的護城河，叫千鳥之淵。\n它是江戸開府之後擴建江戸城時做出來的。這裡原本有一條叫「局澤川」的河，在半藏門和田安門的地方用土堤把河堵住，水積起來就變成了護城河。\n它原本跟旁邊的半藏濠是連在一起的，一九〇〇年為了修路填掉了一段，才分成兩條。\n千鳥之淵最有名的是春天的櫻花，是東京最熱門的賞櫻地點之一，櫻花季晚上還會點燈，綠道上也有划船場，可以在護城河上划船看櫻花。現在是一月，看不到櫻花，不過水邊和水裡有水草、魚、貝類、螢火蟲、蜻蜓，還有鴛鴦這些水鳥，在東京市中心算是生物很豐富的地方。\n綠道對面還有一九五九年建的千鳥之淵戰沒者墓苑，安放著二戰時在海外過世、身分不明的日本人遺骨。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%B3%A5%E3%83%B6%E6%B7%B5"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kudanshita-chidorigafuchi.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 51.6
   },
   {
     "id": "kudanshita-joutoumyoudai",
@@ -3838,13 +3840,15 @@
         "text": "九段坂這邊，靖國通旁邊這座高高的石塔，叫常燈明台，正式名稱是「高燈籠」。\n它是一八七一年獻給招魂社，也就是後來的靖國神社的燈籠。高十六點八公尺，上半部是西洋風，下半部是日式，和洋折衷，是明治初期「文明開化」的代表建築。\n據說對當時的東京人來說，它就像一座「新江戸塔」，讓大家見識明治天皇和新政府的力量。因為它蓋在高台上，據說還被當成燈塔，是品川外海來往船隻的好標記。浮世繪畫家小林清親也畫過它。\n不過它其實搬過家。原本是蓋在九段坂坡頂右手邊的轉角，關東大地震後的道路拓寬工程，一九三〇年把它移到靖國通的南側，就是現在這裡。原本的位置現在是九段坂公園。\n過了馬路，就是靖國神社了。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%81%AF%E6%98%8E%E5%8F%B0"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/kudanshita-joutoumyoudai.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 50.1
   },
   {
     "id": "kudanshita-yasukuni-jinja",
@@ -3865,7 +3869,8 @@
         "text": "我們到靖國神社了。這間神社在日本和國際上都很敏感，所以我盡量只講事實。\n它是一八六九年，奉明治天皇的命令建立的，當時叫「東京招魂社」，一開始是為了祭祀戊辰戰爭中新政府軍的戰死者。後來祭祀對象擴大，往前追溯到一八五三年黑船來航以後，為國事犧牲的人，以及之後歷次對外戰爭的戰死軍人、軍屬等，總共祭祀了兩百四十六萬六千多柱，「柱」是計算神的單位。吉田松陰、坂本龍馬、高杉晉作這些幕末志士也在裡面。\n反過來說，戊辰戰爭時站在舊幕府那一邊的人，像新選組、彰義隊，就沒有被祭祀。\n一八七九年改名為靖國神社，「靖國」兩個字出自中國古籍《春秋左氏傳》的「吾以靖國也」，意思是「讓國家安定」，是明治天皇取的名字。戰前由陸軍和海軍管理，二戰後的一九四六年離開國家管理，變成一般的宗教法人。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -3873,21 +3878,24 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE",
           "https://ja.wikipedia.org/wiki/%E9%81%8A%E5%B0%B1%E9%A4%A8"
-        ]
+        ],
+        "start": 59.68
       },
       {
         "kind": "gossip",
         "text": "講幾個比較輕鬆的。\n第一，東京每年的「櫻花開花宣言」，就是看這裡。氣象廳把境內三棵染井吉野櫻指定為東京的「標本木」，這三棵開了，東京就宣布櫻花開花。\n第二，入口那座巨大的第一鳥居，高約二十五公尺、橫木長約三十四公尺、重一百噸。它表面的顏色不是油漆，而是鋼材本身的鏽色，是一九七四年用耐候性鋼重新做的。\n第三，參道上那尊銅像是大村益次郎，他為了建立招魂社四處奔走，但神社蓋好沒多久就被暗殺了。這尊像是一八九三年做的，是日本第一座西洋式銅像。據說他的姿勢，是戊辰戰爭時當司令官，望著彰義隊固守的上野寬永寺的樣子。也就是昨天去過的上野那一帶。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE"
-        ]
+        ],
+        "start": 116.14
       }
     ],
     "audio": "audio/kudanshita-yasukuni-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kudanshita-yasukuni-jinja.webp",
+    "photo_credit": "Kakidai / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:2018_Haiden_%28Yasukuni_Shrine%29.jpg",
     "verified": false,
-    "photo_source": "2018_Haiden_(Yasukuni_Shrine).jpg"
+    "photo_source": "2018_Haiden_(Yasukuni_Shrine).jpg",
+    "duration": 162.7
   },
   {
     "id": "tokyo-daijingu",
@@ -3909,7 +3917,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%A4%A7%E7%A5%9E%E5%AE%AE",
           "https://www.gotokyo.org/jp/spot/42/index.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -3918,13 +3927,15 @@
           "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%A4%A7%E7%A5%9E%E5%AE%AE",
           "https://www.gotokyo.org/jp/spot/42/index.html",
           "https://rurubu.jp/andmore/article/4526"
-        ]
+        ],
+        "start": 57.98
       }
     ],
     "audio": "audio/tokyo-daijingu.mp3",
     "photo": null,
     "photo_credit": null,
-    "verified": false
+    "verified": false,
+    "duration": 103.7
   },
   {
     "id": "jimbocho-book-town",
@@ -3945,27 +3956,31 @@
         "text": "歡迎來到神保町，被稱為「世界最大的舊書街」「舊書的聖地」。舊書店到底有幾間，說法從一百三十間、一百八十間到四百間以上都有，據說東京都內大約三分之一的舊書都集中在這裡。\n它是怎麼開始的？一八八〇年代，這一帶接連成立了好幾所法律學校：明治法律學校，就是現在的明治大學；英吉利法律學校，現在的中央大學；日本法律學校，現在的日本大學；還有專修學校，現在的專修大學。為了做這些學生的生意，賣法律書的書店，包括舊書店，一間一間開起來。\n每年換學年的時候，學長姐把上完課的課本賣掉，新學期學弟妹再來舊書店買，這種買賣就慢慢變成這條街的文化。後來大學的科系越來越多，書店也跟著專門化，現在每間店都有自己的專門領域：文學、哲學、戲劇、次文化、軍事、自然科學、外文書、文庫本，什麼都有。\n二〇〇一年，舊書店飄出來的那股獨特的紙張香味，還被環境省選為「香味風景一百選」。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "逛的時候注意兩件事。\n第一，你看靖國通上的舊書店，大部分都蓋在馬路的南側，也就是店門朝北。這是為了不讓太陽直射，以免書被曬壞。連以前的主要街道鈴蘭通上的書店，也幾乎都是朝北的。\n第二，二戰時神保町也被空襲，損失很大，可是靖國通沿線的舊書街卻沒有被炸到。有一種說法是，美軍為了保護珍貴的古書，故意避開了這裡。作家司馬遼太郎在《街道漫步》裡寫：「據說葉理綏夫教授向麥克阿瑟將軍建議，把神田神保町從轟炸目標中排除。」不過這個說法真假不明。千代田區的學藝員則推測，是靖國通、皇居和日本橋川擋住了火勢，加上當天的風向，才讓這裡逃過一劫。\n另外提醒你，星期日有些舊書店會休息。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97"
-        ]
+        ],
+        "start": 70.48
       },
       {
         "kind": "anime",
         "text": "神保町也常常出現在小說和動漫裡。\n像是小說《R.O.D READ OR DIE》、漫畫《邪神醬飛踢》、冬目景的漫畫《百木田家的舊書生活》，還有村上春樹的小說《人造衛星情人》，都出現過這條舊書街。如果你是這些作品的粉絲，可以想像一下角色們在這裡翻書的樣子。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97"
-        ]
+        ],
+        "start": 123.18
       }
     ],
     "audio": "audio/jimbocho-book-town.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/jimbocho-book-town.webp",
+    "photo_credit": "Lombroso / Public domain / https://commons.wikimedia.org/wiki/File:Secondhand_bookstores%2C_at_Kanda-Jinbocho_1.jpg",
     "verified": false,
-    "photo_source": "Secondhand_bookstores,_at_Kanda-Jinbocho_1.jpg"
+    "photo_source": "Secondhand_bookstores,_at_Kanda-Jinbocho_1.jpg",
+    "duration": 143.9
   }
 ]
