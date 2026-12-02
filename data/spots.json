@@ -1975,7 +1975,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 90.6
+    "duration": 90.6,
+    "photo_source": "Iwaya_Caves_-_Enoshima,_Japan_-_DSC07964.jpg"
   },
   {
     "id": "enoshima-chigogafuchi",
@@ -2205,7 +2206,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 137.1
+    "duration": 137.1,
+    "photo_source": "Tsukiji_Outer_Market_2.jpg"
   },
   {
     "id": "tsukiji-namiyoke-inari",
@@ -2253,7 +2255,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 124.6
+    "duration": 124.6,
+    "photo_source": "Namiyoke_inari_jinja-1.jpg"
   },
   {
     "id": "tsukiji-shinkiraku",
@@ -2322,7 +2325,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 98.4
+    "duration": 98.4,
+    "photo_source": "Tsukiji_Shogekijo.JPG"
   },
   {
     "id": "hamarikyu-garden",
@@ -2369,7 +2373,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 179.4
+    "duration": 179.4,
+    "photo_source": "2018_Hama-rikyū_Garden_02.jpg"
   },
   {
     "id": "hamarikyu-old-shimbashi-station",
@@ -2398,7 +2403,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 72.1
+    "duration": 72.1,
+    "photo_source": "Shiodome_City_Center_and_Old_Shinbashi_Station.jpg"
   },
   {
     "id": "shimbashi-sl-square",
@@ -2437,7 +2443,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 104.5
+    "duration": 104.5,
+    "photo_source": "Shimbashi_Station_Steam-Locomotive_Square_as_seen_from_JR_platform_-_oct_8_2019.jpeg"
   },
   {
     "id": "shimbashi-karasumori-jinja",
@@ -2477,7 +2484,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 126.4
+    "duration": 126.4,
+    "photo_source": "Karasumori-jinja1.jpg"
   },
   {
     "id": "shimbashi-shinshodo",
@@ -2515,7 +2523,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 95.3
+    "duration": 95.3,
+    "photo_source": "Shinshodo-1.jpg"
   },
   {
     "id": "shimbashi-suegen",
@@ -2624,7 +2633,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 86.1
+    "duration": 86.1,
+    "photo_source": "Amazake_yokocho_street_overview_2014.jpg"
   },
   {
     "id": "ningyocho-suitengu",
@@ -2704,7 +2714,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 99.4
+    "duration": 99.4,
+    "photo_source": "Koami_jinja.jpg"
   },
   {
     "id": "ningyocho-chanoki-jinja",
@@ -2734,7 +2745,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 51.4
+    "duration": 51.4,
+    "photo_source": "Chanoki_Shrine,_Nihonbashi-Ningyōchō_-_Jun_18,_2009.jpg"
   },
   {
     "id": "ningyocho-matsushima-jinja",
@@ -2764,7 +2776,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 44.2
+    "duration": 44.2,
+    "photo_source": "Matsushima-jinja(Nihonbashi-Ningyōchō,_Chūō)_01.jpg"
   },
   {
     "id": "ningyocho-suehiro-jinja",
@@ -2795,7 +2808,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 55.7
+    "duration": 55.7,
+    "photo_source": "Suehiro-jinja(Nihonbashi-Ningyōchō,_Chūō)_01.jpg"
   },
   {
     "id": "ningyocho-okannonji",
@@ -2950,7 +2964,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 90.6
+    "duration": 90.6,
+    "photo_source": "Asakusa_Shrine_2024.jpg"
   },
   {
     "id": "asakusa-denboin-dori",
@@ -3027,7 +3042,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 76.4
+    "duration": 76.4,
+    "photo_source": "Kamiya_bar_at_Asakusa_Tokyo.JPG"
   },
   {
     "id": "asakusa-ryounkaku-site",
@@ -3064,7 +3080,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 109.9
+    "duration": 109.9,
+    "photo_source": "Ryounkaku-beforedestruction-pond.jpg"
   },
   {
     "id": "ueno-ameyoko",
@@ -3101,7 +3118,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 146.9
+    "duration": 146.9,
+    "photo_source": "Ameya-yokocho01s5s3200.jpg"
   },
   {
     "id": "ueno-saigo-statue",
@@ -3138,7 +3156,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 127.5
+    "duration": 127.5,
+    "photo_source": "Statue_of_Saigo_Takamori,_Ueno_Park,_Tokyo.jpg"
   },
   {
     "id": "ueno-shinobazu-pond",
@@ -3175,7 +3194,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 105.4
+    "duration": 105.4,
+    "photo_source": "Shinobazu_pond_Tokyo_2017.jpg"
   },
   {
     "id": "ueno-shitamachi-museum",
@@ -3204,7 +3224,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 67.4
+    "duration": 67.4,
+    "photo_source": "Tokyo_Ueno_Shitamachi_Museum.jpg"
   },
   {
     "id": "ueno-suzumoto-engeijo",
@@ -3279,7 +3300,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 119.1
+    "duration": 119.1,
+    "photo_source": "Nijuubashi2.jpg"
   },
   {
     "id": "kokyo-sakuradamon",
@@ -3350,7 +3372,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 64.1
+    "duration": 64.1,
+    "photo_source": "Statue_of_Kusunoki_Masashige_2022-09-22.jpg"
   },
   {
     "id": "kokyo-otemon",
@@ -3412,7 +3435,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 61.1
+    "duration": 61.1,
+    "photo_source": "Hyakunin_Bansho_Guardhouse,_Edo_Castle,_May_2017.jpg"
   },
   {
     "id": "kokyo-ninomaru-garden",
@@ -3444,7 +3468,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 77.2
+    "duration": 77.2,
+    "photo_source": "Tokyo_Imperial_Palace_Ninomaru_Garden_Pond_by_Don_Ramey_Logan.jpg"
   },
   {
     "id": "kokyo-fujimi-yagura",
@@ -3474,7 +3499,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 54.1
+    "duration": 54.1,
+    "photo_source": "Edo_castle_Fujimi-yagura_01.JPG"
   },
   {
     "id": "kokyo-matsu-no-oroka",
@@ -3553,7 +3579,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 98.8
+    "duration": 98.8,
+    "photo_source": "Honmaru_site.jpg"
   },
   {
     "id": "kokyo-tenshudai",
@@ -3615,7 +3642,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 53.0
+    "duration": 53.0,
+    "photo_source": "Stone_Wall_between_Bairinzaka_Slope_and_Shiomizaka_Slope,_Tokyo_Imperial_Palace_Gardens.jpg"
   },
   {
     "id": "kokyo-kitahanebashimon",
@@ -3684,7 +3712,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 111.8
+    "duration": 111.8,
+    "photo_source": "Kitanomaru_Park_01.jpg"
   },
   {
     "id": "kudanshita-budokan",
@@ -3753,7 +3782,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 60.3
+    "duration": 60.3,
+    "photo_source": "Tayasu-mon_2012.JPG"
   },
   {
     "id": "kudanshita-shimizumon",
@@ -3790,7 +3820,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 53.4
+    "duration": 53.4,
+    "photo_source": "Shimizu-mon1.jpg"
   },
   {
     "id": "kudanshita-chidorigafuchi",
@@ -3819,7 +3850,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 51.6
+    "duration": 51.6,
+    "photo_source": "Chidorigafuchi_sakura.JPG"
   },
   {
     "id": "kudanshita-joutoumyoudai",
@@ -3848,7 +3880,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 50.1
+    "duration": 50.1,
+    "photo_source": "常燈明台.jpeg"
   },
   {
     "id": "kudanshita-yasukuni-jinja",
@@ -3935,7 +3968,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 103.7
+    "duration": 103.7,
+    "photo_source": "Tokyo_Daijingu_2019e.jpg"
   },
   {
     "id": "jimbocho-book-town",
