@@ -44,6 +44,11 @@
       "name": "山梨縣"
     },
     {
+      "id": "chiba",
+      "country": "jp",
+      "name": "千葉縣"
+    },
+    {
       "id": "taipei",
       "country": "tw-test",
       "name": "台北市"
@@ -340,6 +345,21 @@
         "lng": 138.5894
       },
       "radius_m": 1200
+    },
+    {
+      "id": "narita",
+      "name": "成田",
+      "region": "chiba",
+      "note": "京成成田站、表參道、成田山新勝寺、成田山公園（AEON 不做）。境內建築查不到個別座標，暫用維基百科的新勝寺座標",
+      "days": [
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "center": {
+        "lat": 35.786053,
+        "lng": 140.318275
+      },
+      "radius_m": 1500
     },
     {
       "id": "kichijoji",
