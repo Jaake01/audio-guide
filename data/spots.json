@@ -1972,8 +1972,8 @@
       }
     ],
     "audio": "audio/enoshima-iwaya.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/enoshima-iwaya.webp",
+    "photo_credit": "Daderot / CC0 / https://commons.wikimedia.org/wiki/File:Iwaya_Caves_-_Enoshima%2C_Japan_-_DSC07964.jpg",
     "verified": false,
     "duration": 90.6,
     "photo_source": "Iwaya_Caves_-_Enoshima,_Japan_-_DSC07964.jpg"
@@ -2203,8 +2203,8 @@
       }
     ],
     "audio": "audio/tsukiji-outer-market.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/tsukiji-outer-market.webp",
+    "photo_credit": "Aw1805 / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_2.jpg",
     "verified": false,
     "duration": 137.1,
     "photo_source": "Tsukiji_Outer_Market_2.jpg"
@@ -2252,8 +2252,8 @@
       }
     ],
     "audio": "audio/tsukiji-namiyoke-inari.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/tsukiji-namiyoke-inari.webp",
+    "photo_credit": "江戸村のとくぞう / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Namiyoke_inari_jinja-1.jpg",
     "verified": false,
     "duration": 124.6,
     "photo_source": "Namiyoke_inari_jinja-1.jpg"
@@ -2322,8 +2322,8 @@
       }
     ],
     "audio": "audio/tsukiji-shogekijo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/tsukiji-shogekijo.webp",
+    "photo_credit": "Tak1701d / Public domain / https://commons.wikimedia.org/wiki/File:Tsukiji_Shogekijo.JPG",
     "verified": false,
     "duration": 98.4,
     "photo_source": "Tsukiji_Shogekijo.JPG"
@@ -2370,8 +2370,8 @@
       }
     ],
     "audio": "audio/hamarikyu-garden.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/hamarikyu-garden.webp",
+    "photo_credit": "Kakidai / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:2018_Hama-riky%C5%AB_Garden_02.jpg",
     "verified": false,
     "duration": 179.4,
     "photo_source": "2018_Hama-rikyū_Garden_02.jpg"
@@ -2400,8 +2400,8 @@
       }
     ],
     "audio": "audio/hamarikyu-old-shimbashi-station.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/hamarikyu-old-shimbashi-station.webp",
+    "photo_credit": "Flow in edgewise / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Shiodome_City_Center_and_Old_Shinbashi_Station.jpg",
     "verified": false,
     "duration": 72.1,
     "photo_source": "Shiodome_City_Center_and_Old_Shinbashi_Station.jpg"
@@ -2440,8 +2440,8 @@
       }
     ],
     "audio": "audio/shimbashi-sl-square.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimbashi-sl-square.webp",
+    "photo_credit": "Nesnad / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Shimbashi_Station_Steam-Locomotive_Square_as_seen_from_JR_platform_-_oct_8_2019.jpeg",
     "verified": false,
     "duration": 104.5,
     "photo_source": "Shimbashi_Station_Steam-Locomotive_Square_as_seen_from_JR_platform_-_oct_8_2019.jpeg"
@@ -2481,8 +2481,8 @@
       }
     ],
     "audio": "audio/shimbashi-karasumori-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimbashi-karasumori-jinja.webp",
+    "photo_credit": "KENPEI / GFDL / https://commons.wikimedia.org/wiki/File:Karasumori-jinja1.jpg",
     "verified": false,
     "duration": 126.4,
     "photo_source": "Karasumori-jinja1.jpg"
@@ -2520,8 +2520,8 @@
       }
     ],
     "audio": "audio/shimbashi-shinshodo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimbashi-shinshodo.webp",
+    "photo_credit": "江戸村のとくぞう / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Shinshodo-1.jpg",
     "verified": false,
     "duration": 95.3,
     "photo_source": "Shinshodo-1.jpg"
@@ -2630,8 +2630,8 @@
       }
     ],
     "audio": "audio/ningyocho-amazake-yokocho.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-amazake-yokocho.webp",
+    "photo_credit": "Kentin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Amazake_yokocho_street_overview_2014.jpg",
     "verified": false,
     "duration": 86.1,
     "photo_source": "Amazake_yokocho_street_overview_2014.jpg"
@@ -2773,8 +2773,8 @@
       }
     ],
     "audio": "audio/ningyocho-matsushima-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-matsushima-jinja.webp",
+    "photo_credit": "Higa4 / CC0 / https://commons.wikimedia.org/wiki/File:Matsushima-jinja%28Nihonbashi-Ningy%C5%8Dch%C5%8D%2C_Ch%C5%AB%C5%8D%29_01.jpg",
     "verified": false,
     "duration": 44.2,
     "photo_source": "Matsushima-jinja(Nihonbashi-Ningyōchō,_Chūō)_01.jpg"
@@ -4037,7 +4037,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE",
           "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%9D%BE%E9%99%B0"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -4045,7 +4046,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE",
           "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%9D%BE%E9%99%B0"
-        ]
+        ],
+        "start": 96.82
       },
       {
         "kind": "gossip",
@@ -4053,14 +4055,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE",
           "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BC%8A%E7%9B%B4%E5%BC%BC"
-        ]
+        ],
+        "start": 172.76
       }
     ],
     "audio": "audio/setagaya-shoin-jinja.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 220.7,
     "photo_source": "Yoshida_Shoin2.jpg"
   },
   {
@@ -4085,21 +4088,23 @@
           "https://www.tv-tokyo.co.jp/adomachi/backnumber/20100911/9665.html",
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE%E5%89%8D%E9%A7%85",
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "一個小彩蛋：這附近若林一帶，以前是世田谷城主吉良家的領地。維基百科的條目提到，松陰神社前有一間叫「吉良」的日本料理店，若林也有好幾間店名帶著「吉良」兩個字。\n等一下你去豪德寺旁邊的世田谷城址公園，就會聽到吉良家的故事。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE"
-        ]
+        ],
+        "start": 44.05
       }
     ],
     "audio": "audio/setagaya-shoin-jinja-dori.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 61.1
   },
   {
     "id": "setagaya-line",
@@ -4120,7 +4125,8 @@
         "text": "你剛剛搭的這兩節小電車，是東急世田谷線。它和都電荒川線，是東京都內僅存的兩條「軌道線」，也就是法律上算路面電車的路線。\n不過它跟荒川線不一樣，幾乎整條線都有自己的專用軌道，真的跑在馬路上的，只有一個地方：若林平交道，就是和環狀七號線交叉的那個路口。那裡的鐵路號誌跟馬路的紅綠燈是連動的，電車快到的時候，要等馬路的燈號變了才能過，所以會看到電車乖乖停下來等紅燈，很可愛。\n這條線從三軒茶屋到下高井戸，全長只有五公里，十個車站，每兩站之間都不到一公里，全程搭完大概十七、十八分鐘。最高速度依法律只能開到時速四十公里。票價不管坐多遠都一樣，大人一百六十日圓，上車就付。\n它的歷史可以追溯到一九二五年，當時是「玉川電氣鐵道」，大家都暱稱「玉電」的一條支線。後來玉電被東急的前身合併。一九六九年，玉電從澀谷到二子玉川園那段主線被廢掉，因為它跑在馬路上，車越來越多就被淘汰了。剩下的這段支線因為大部分是自己的軌道，旁邊的道路又不好拓寬，才逃過一劫，改名叫世田谷線，一直開到今天。\n另外有個小規則：除了終點站，上車要從第一節前門或第二節後門上，下車則是從中間兩個門下。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%80%A5%E4%B8%96%E7%94%B0%E8%B0%B7%E7%B7%9A"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -4129,14 +4135,15 @@
           "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%80%A5%E4%B8%96%E7%94%B0%E8%B0%B7%E7%B7%9A",
           "https://ja.wikipedia.org/wiki/%E6%8B%9B%E3%81%8D%E7%8C%AB",
           "https://www.tokyu.co.jp/railway/nekodensya/timetable/"
-        ]
+        ],
+        "start": 80.69
       }
     ],
     "audio": "audio/setagaya-line.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 120.9,
     "photo_source": "Tokyu-EC300-3.jpg"
   },
   {
@@ -4159,7 +4166,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E8%B1%AA%E5%BE%B3%E5%AF%BA",
           "https://ja.wikipedia.org/wiki/%E6%8B%9B%E3%81%8D%E7%8C%AB"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -4168,14 +4176,15 @@
           "https://ja.wikipedia.org/wiki/%E8%B1%AA%E5%BE%B3%E5%AF%BA",
           "https://ja.wikipedia.org/wiki/%E6%8B%9B%E3%81%8D%E7%8C%AB",
           "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BC%8A%E7%9B%B4%E5%BC%BC"
-        ]
+        ],
+        "start": 64.55
       }
     ],
     "audio": "audio/setagaya-gotokuji.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 140.5,
     "photo_source": "Gōtoku-ji.jpg"
   },
   {
@@ -4199,14 +4208,15 @@
           "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%9F%8E",
           "https://ja.wikipedia.org/wiki/%E8%B1%AA%E5%BE%B3%E5%AF%BA",
           "https://ja.wikipedia.org/wiki/%E5%90%89%E8%89%AF%E9%A0%BC%E5%BA%B7"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/setagaya-castle-ruins.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 68.2
   },
   {
     "id": "setagaya-hachimangu",
@@ -4227,21 +4237,23 @@
         "text": "宮之坂站旁邊這間神社，是世田谷八幡宮。你剛剛下車的「宮之坂」站，站名就來自神社東邊的那條坡道「宮之坂」。\n相傳一〇九一年，名將源義家打完東北的「後三年之役」，回程經過這裡遇到大雨，只好停下來等天氣變好。他覺得這次能打贏，都是靠平常拜的八幡神保佑，於是把九州宇佐八幡宮的神明分靈請到這裡來祭祀。又是一個躲雨的故事，這一帶的雨好像特別多。\n不過比較實際的說法是，一五四六年世田谷城主吉良賴康重建了社殿，讓神社發展起來，這一年被認為才是真正的創建時間。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "這間神社有一個特色：相撲。\n以前村民會在這裡舉行奉納相撲，用勝負來占卜明年是豐收還是歉收，也感謝今年的收成。所以境內有土俵，也有讓大力士比力氣的「力石」。它和澀谷冰川神社、大井鹿嶋神社，並稱江戶郊外三大相撲。現在每年九月十五日的秋季例祭，東京農業大學的相撲部還會來這裡比賽奉納。\n另外，一八一三年蓋的舊本殿，被整個收在一九六四年蓋的現在這座社殿裡面。境內還有一間「汽車神社」，合祀在本殿，可以求行車平安。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE"
-        ]
+        ],
+        "start": 37.28
       }
     ],
     "audio": "audio/setagaya-hachimangu.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 70.0
   },
   {
     "id": "shimokitazawa-town",
@@ -4262,7 +4274,8 @@
         "text": "歡迎來到下北澤，大家都簡稱「下北」。這裡是古著店、小劇場、Live House 和小餐廳擠成一團的街區，常常跟吉祥寺、三軒茶屋、中目黑這些地方一起，被雜誌選為「年輕人想住的街」。\n不過你知道嗎？下北澤一開始根本不在車站這裡。一八八九年以前這裡是「下北澤村」，村子原本的中心在南邊，也就是等一下要去的北澤八幡宮和森巖寺那一帶。明治時代的地圖上，那附近還寫著「下北澤本村」。直到大正時代，這裡都還是農村。\n轉捩點是一九二三年的關東大地震，很多人從東京市區搬到郊外。接著一九二七年小田急線的下北澤站開了，一九三三年京王井之頭線也通車，兩條線在這裡交叉，人口一下子多起來，工匠、商人也搬進來。\n有趣的是，車站南邊原本是水田，地盤很軟，不適合蓋住宅，結果反而變成商店聚集的地方。你現在走的南口商店街一帶，就是這樣來的。\n因為地形高高低低，車站周圍都是彎來彎去的窄巷，很多地方只有兩公尺寬。這種小巷子剛好適合開小店，所以從以前就有很多雜貨、古著、布料店，還曾經被叫做「Cotton Town」，棉花之城。\n搭電車到新宿、澀谷都不用轉車，又便宜又方便，所以吸引了一堆年輕人，古著店、餐廳、Live House 就這樣越開越多。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -4270,7 +4283,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2",
           "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AB%E3%83%B3%E4%B8%8B%E5%8C%97"
-        ]
+        ],
+        "start": 168.59
       },
       {
         "kind": "anime",
@@ -4278,14 +4292,15 @@
         "sources": [
           "https://minnano-rakuraku.com/contents/bocchi-rocks-shimokita-17721/",
           "https://www.mapple.net/original/480262/"
-        ]
+        ],
+        "start": 218.51
       }
     ],
     "audio": "audio/shimokitazawa-town.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 246.4,
     "photo_source": "Shimokitazawa_Street_2015.jpg"
   },
   {
@@ -4309,14 +4324,15 @@
           "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A4%9A%E5%8A%87%E5%A0%B4",
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2%E3%82%B6%E3%83%BB%E3%82%B9%E3%82%BA%E3%83%8A%E3%83%AA",
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2%E9%A7%85%E5%89%8D%E5%8A%87%E5%A0%B4"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/shimokitazawa-honda-theater.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 92.9
   },
   {
     "id": "shimokitazawa-kitazawa-hachiman",
@@ -4337,7 +4353,8 @@
         "text": "走到這裡，你已經離開熱鬧的商店街，來到下北澤原本的中心了。這間是北澤八幡神社，通稱北澤八幡宮，是世田谷區北邊的守護神。\n它的起源不太清楚，相傳是十五世紀後半，當時的世田谷城主吉良家，也就是剛剛在世田谷聽到的那一家，從別處請來八幡神祭祀。之後吉良家的家臣在下北澤村定居、開墾土地。所以這間神社可以說是跟著下北澤一起長大的。\n它還有一個很響亮的稱號：「世田谷七澤八八幡第一」。世田谷有很多地名帶「澤」，也有很多八幡神社，這句話就是說，這裡是其中最氣派的一間。\n現在的社殿，據說是一八五二年重建的。境內除了本殿，還有神樂殿、高良玉垂社、弁天社，以及好幾間稻荷社。\n神社蓋在台地邊緣的斜坡上，所以有好幾層高低差，還留著不少老樹，旁邊就是安靜的住宅區。剛剛逛完人擠人的商店街，來這裡喘口氣剛好。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%BE%A4%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -4345,14 +4362,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%BE%A4%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
           "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2"
-        ]
+        ],
+        "start": 66.98
       }
     ],
     "audio": "audio/shimokitazawa-kitazawa-hachiman.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 96.9,
     "photo_source": "Kitazawa_hachiman_shrine_setagaya_2014.jpg"
   },
   {
@@ -4374,28 +4392,31 @@
         "text": "北澤八幡隔壁這間寺，是森巖寺。它的來頭不小：一六〇八年，為了供奉結城秀康的牌位而建。\n結城秀康是誰？他是德川家康的次子。一六〇七年，秀康知道自己快不行了，就送黃金給他一直很信賴的越前一乘寺的萬世和尚，遺言要在江戶蓋一間寺。萬世和尚年紀太大，沒辦法完成，就交給弟子去辦，於是有了森巖寺。秀康的牌位現在還放在本堂裡。\n以前它也是隔壁北澤八幡的「別當寺」，就是負責管理神社的寺院，所以山號叫「八幡山」。明治時代神佛分離以後，兩邊才分開。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B7%8C%E5%AF%BA_%28%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%29"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
         "text": "江戶時代，森巖寺最有名的不是秀康，而是「灸」，就是用艾草燒穴位的那種治療。\n江戶時代的旅遊書《江戶名所圖會》記載了一個故事：森巖寺的開山和尚孫公，是紀州加太人，一直被腰痛折磨。他很虔誠地向家鄉的淡島明神祈禱，有一天晚上夢到淡島明神出現，教他灸的秘法。和尚照著做，多年的腰痛馬上就好了。他非常感謝，就把淡島明神從加太請到這裡，蓋了淡島堂，還把秘法教給寺裡的和尚。結果「淡島的灸」聲名大噪，很多人特地來這裡治病。\n另一個有名的是「針供養」。每年二月八日，大家把用壞的舊針插在豆腐上，在淡島堂舉行法會，感謝針一年來的辛苦。這個儀式從什麼時候開始不清楚，但江戶末期已經出現在狂歌裡，可見當時就很有名。它現在是世田谷區指定的無形民俗文化財。淡島堂前面還有一座「針塚」。\n淡島堂是一八三六年重建的，是寺裡最老的建築。它看起來像佛堂，其實是神社的結構，正式名稱叫「北澤淡島明神社」。旁邊的幼稚園叫「淡島幼稚園」，也是因為這一帶以前就被叫做「淡島」。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B7%8C%E5%AF%BA_%28%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%29"
-        ]
+        ],
+        "start": 43.36
       },
       {
         "kind": "gossip",
         "text": "兩個小知識。\n第一，境內有一對大銀杏樹，據說從開山時就在了，樹齡推估四百年甚至六百年以上。一九八八年的《世田谷名木百選》說其中一棵是「世田谷樹幹最粗的樹」。\n第二，這裡以前有一座「富士塚」，就是江戶時代信仰富士山的人模仿富士山堆的小山，一八二一年蓋的，最高點海拔大約四十公尺。可惜二〇〇六年因為整理墓地被剷平了。挖掘調查的時候還發現，戰時有人以為它是天然的小山，在裡面挖了兩個防空洞。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B7%8C%E5%AF%BA_%28%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%29"
-        ]
+        ],
+        "start": 121.53
       }
     ],
     "audio": "audio/shimokitazawa-shinganji.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 155.8,
     "photo_source": "Shinganji_temple_setagaya_tokyo_2014.jpg"
   },
   {
@@ -4417,35 +4438,39 @@
         "text": "這隻銅像，大概是全日本最有名的狗：忠犬八公。\n八公是一隻公的秋田犬，一九二三年十一月出生在秋田縣大館。牠的主人是東京帝國大學農學部的教授上野英三郎，非常愛狗，家裡本來就養了好幾隻。上野教授家住在澀谷，八公每天會在門口送他出門，有時候還會陪他走到澀谷車站，接他回家。\n可是好日子只過了一年多。一九二五年五月，上野教授開完教授會議後腦溢血倒下，突然過世了。八公之後三天什麼都不吃。\n更慘的是，上野教授和太太八重子沒有正式登記結婚，八重子沒辦法繼承財產，也不能繼續住在原本的家。八公先後被寄養在日本橋的和服店、淺草的人家，可是牠一直想回去找主人，到處惹麻煩。最後被送到住在代代木富谷、從小就很疼牠的園丁小林家。\n從那時候開始，大家常常在澀谷車站，在上野教授以前回家的時間，看到八公。牠在小林家吃完飯，就又跑去車站，看著來來往往的人。\n一開始牠過得並不好，常被路人和攤販欺負，被小孩捉弄。一九三二年，日本犬保存會的會長齋藤弘吉看不下去，投稿到《東京朝日新聞》，題目是〈可憐的老狗物語〉。這篇文章讓八公一夕爆紅，很多人帶食物來看牠，車站也讓牠在站裡睡覺。\n一九三四年四月，澀谷站前立起了八公的銅像，揭幕典禮上，八公本尊也有出席。動物活著的時候就有銅像，非常罕見。\n隔年，一九三五年三月八日，八公被發現死在澀谷川的稻荷橋附近，離上野教授過世已經快十年。牠的遺體被做成標本，現在放在上野的國立科學博物館。牠也跟上野教授葬在青山靈園的同一個墓地。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%BF%A0%E7%8A%AC%E3%83%8F%E3%83%81%E5%85%AC"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "你眼前這隻其實是第二代。\n第一代銅像是雕刻家安藤照做的，二戰時金屬不夠，政府下令回收金屬，一九四四年十月，八公像也被「徵召」，車站還幫牠披上國旗辦了「出陣式」，最後被熔掉了。安藤照本人也在空襲中過世。\n戰後一九四八年八月，安藤照的兒子安藤士重新做了現在這座。因為物資不足，他還把父親留下來的另一件作品熔掉來鑄八公。重建的時候，因為「忠犬」兩個字聽起來太有軍國主義味道，還有人提議改叫「愛犬八公」。\n同年八月底，海倫・凱勒來日本時，也特地來摸了這座八公像。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%BF%A0%E7%8A%AC%E3%83%8F%E3%83%81%E5%85%AC"
-        ]
+        ],
+        "start": 103.69
       },
       {
         "kind": "gossip",
         "text": "幾個關於八公的八卦。\n第一，牠的死因。東京帝大解剖後發現，牠的心臟裡有大量的絲蟲，當時還沒有預防藥。胃裡還找到三、四根像是烤雞肉串的竹籤，看來大家真的很愛餵牠吃東西。\n第二，晚年照片裡牠的左耳是垂下來的。這不是天生的，有人說是被野狗咬傷的後遺症，也有人說是當時照顧牠的人縫傷口沒縫好。\n第三，據說上野教授覺得表演把戲會讓狗「心變得卑賤」，從來不讓八公做這種事，可是後來有照片拍到八公好像在跟站務員「握手」。\n第四，做標本的師傅本田晉後來回憶，他在八公的身體裡偷偷放了一個信封，寫著牠什麼時候死、什麼時候做的、誰做的。他做了幾萬件標本，只有八公這一件這樣做過。\n還有，澀谷站的站員以前寫了一本「八公日記」，現在由 JR 澀谷站長一代一代傳下去。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%BF%A0%E7%8A%AC%E3%83%8F%E3%83%81%E5%85%AC"
-        ]
+        ],
+        "start": 141.53
       },
       {
         "kind": "anime",
         "text": "八公的故事被拍成好幾部電影：一九八七年松竹的《八公物語》，二〇〇九年的好萊塢電影《忠犬小八》，李察・吉爾為了宣傳還特地來澀谷看八公像。二〇二三年中國也以《八公物語》為原型翻拍了《忠犬八公》，片中的狗改名叫「八筒」，就是麻將牌的八筒。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E5%BF%A0%E7%8A%AC%E3%83%8F%E3%83%81%E5%85%AC"
-        ]
+        ],
+        "start": 199.37
       }
     ],
     "audio": "audio/shibuya-hachiko.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 217.8,
     "photo_source": "Faithful_Dog_Hachiko_Photo.png"
   },
   {
