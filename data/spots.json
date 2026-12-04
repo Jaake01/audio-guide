@@ -2711,8 +2711,8 @@
       }
     ],
     "audio": "audio/ningyocho-koami-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-koami-jinja.webp",
+    "photo_credit": "Beryllium Transistor / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Koami_jinja.jpg",
     "verified": false,
     "duration": 99.4,
     "photo_source": "Koami_jinja.jpg"
@@ -2742,8 +2742,8 @@
       }
     ],
     "audio": "audio/ningyocho-chanoki-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-chanoki-jinja.webp",
+    "photo_credit": "SnippyHolloW / CC BY-SA 2.0 / https://commons.wikimedia.org/wiki/File:Chanoki_Shrine%2C_Nihonbashi-Ningy%C5%8Dch%C5%8D_-_Jun_18%2C_2009.jpg",
     "verified": false,
     "duration": 51.4,
     "photo_source": "Chanoki_Shrine,_Nihonbashi-Ningyōchō_-_Jun_18,_2009.jpg"
@@ -2805,8 +2805,8 @@
       }
     ],
     "audio": "audio/ningyocho-suehiro-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ningyocho-suehiro-jinja.webp",
+    "photo_credit": "Higa4 / CC0 / https://commons.wikimedia.org/wiki/File:Suehiro-jinja%28Nihonbashi-Ningy%C5%8Dch%C5%8D%2C_Ch%C5%AB%C5%8D%29_01.jpg",
     "verified": false,
     "duration": 55.7,
     "photo_source": "Suehiro-jinja(Nihonbashi-Ningyōchō,_Chūō)_01.jpg"
@@ -2961,8 +2961,8 @@
       }
     ],
     "audio": "audio/asakusa-jinja.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-jinja.webp",
+    "photo_credit": "Qian2007 / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Asakusa_Shrine_2024.jpg",
     "verified": false,
     "duration": 90.6,
     "photo_source": "Asakusa_Shrine_2024.jpg"
@@ -3039,8 +3039,8 @@
       }
     ],
     "audio": "audio/asakusa-kamiya-bar.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-kamiya-bar.webp",
+    "photo_credit": "Kakidai / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Kamiya_bar_at_Asakusa_Tokyo.JPG",
     "verified": false,
     "duration": 76.4,
     "photo_source": "Kamiya_bar_at_Asakusa_Tokyo.JPG"
@@ -3077,8 +3077,8 @@
       }
     ],
     "audio": "audio/asakusa-ryounkaku-site.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/asakusa-ryounkaku-site.webp",
+    "photo_credit": "Unknown author Unknown author / Public domain / https://commons.wikimedia.org/wiki/File:Ryounkaku-beforedestruction-pond.jpg",
     "verified": false,
     "duration": 109.9,
     "photo_source": "Ryounkaku-beforedestruction-pond.jpg"
@@ -3115,8 +3115,8 @@
       }
     ],
     "audio": "audio/ueno-ameyoko.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ueno-ameyoko.webp",
+    "photo_credit": "663highland / GFDL / https://commons.wikimedia.org/wiki/File:Ameya-yokocho01s5s3200.jpg",
     "verified": false,
     "duration": 146.9,
     "photo_source": "Ameya-yokocho01s5s3200.jpg"
@@ -3153,8 +3153,8 @@
       }
     ],
     "audio": "audio/ueno-saigo-statue.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ueno-saigo-statue.webp",
+    "photo_credit": "Daderot / Public domain / https://commons.wikimedia.org/wiki/File:Statue_of_Saigo_Takamori%2C_Ueno_Park%2C_Tokyo.jpg",
     "verified": false,
     "duration": 127.5,
     "photo_source": "Statue_of_Saigo_Takamori,_Ueno_Park,_Tokyo.jpg"
@@ -3191,8 +3191,8 @@
       }
     ],
     "audio": "audio/ueno-shinobazu-pond.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ueno-shinobazu-pond.webp",
+    "photo_credit": "Alexandar Vujadinovic / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Shinobazu_pond_Tokyo_2017.jpg",
     "verified": false,
     "duration": 105.4,
     "photo_source": "Shinobazu_pond_Tokyo_2017.jpg"
@@ -3221,8 +3221,8 @@
       }
     ],
     "audio": "audio/ueno-shitamachi-museum.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/ueno-shitamachi-museum.webp",
+    "photo_credit": "Tarourashima / Public domain / https://commons.wikimedia.org/wiki/File:Tokyo_Ueno_Shitamachi_Museum.jpg",
     "verified": false,
     "duration": 67.4,
     "photo_source": "Tokyo_Ueno_Shitamachi_Museum.jpg"
@@ -3432,8 +3432,8 @@
       }
     ],
     "audio": "audio/kokyo-hyakunin-bansho.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kokyo-hyakunin-bansho.webp",
+    "photo_credit": "Celuici / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Hyakunin_Bansho_Guardhouse%2C_Edo_Castle%2C_May_2017.jpg",
     "verified": false,
     "duration": 61.1,
     "photo_source": "Hyakunin_Bansho_Guardhouse,_Edo_Castle,_May_2017.jpg"
@@ -4492,21 +4492,23 @@
         "text": "現在你眼前這個大路口，就是澀谷十字路口，正式名稱其實叫「澀谷站前交差點」。\n它是一個五岔路口，十條車道交會，五條斑馬線同時變綠燈，所有人可以往任何方向走，包括斜著穿過去。所以被叫做「Scramble」，就是攪成一團的意思。\n有多擠？二〇一六年澀谷中心街的網站說，一個綠燈最多有三千人一起過。按照二〇一四年的調查推算，平日一天大約二十六萬人走過這裡。所以它被稱為「世界上最擁擠的十字路口」。不過有趣的是，雖然人這麼多，車子在尖峰時段反而很少塞車。\n站在路口看一圈：東南邊的廣場就是八公像；西北角那棟整面玻璃牆都是螢幕的大樓，是 QFRONT；往西走，正前方就是 109。路口正下方還有地下街，再下面就是東急田園都市線和半蓋門線的澀谷站。\n這裡也是日本最貴的戶外廣告地段之一。周圍六面大螢幕一直在播廣告和音樂錄影帶。二〇一四年的資料說，其中一面螢幕，一天播四個多小時、播一週，廣告費大約三百萬日圓。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "這個路口怎麼變成國際景點的？\n關鍵是二〇〇三年蘇菲亞・柯波拉導演的電影《愛情不用翻譯》，在這裡拍了外景，從此外國的旅遊書都會介紹「Shibuya Crossing」，地位就像紐約的時代廣場。據說柯波拉形容這裡的景象，就像電影《銀翼殺手》。二〇一六年里約奧運閉幕式，介紹下一屆東京奧運的影片，開頭也是在這個路口拍的。\n不過人多也有麻煩。從二〇〇二年日韓世界盃開始，每到跨年、世界盃、萬聖節，就有一大群年輕人來這裡狂歡，造成很多問題。後來澀谷區在二〇一九年訂了俗稱「萬聖節條例」的規定。\n也有人在這裡搞事被罰：一九九六年有電視節目讓體操選手在路口跳大繩；二〇一九年還有 YouTuber 把床搬到路口中間躺下來拍影片，結果都被移送法辦。所以拍照可以，別太誇張喔。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9"
-        ]
+        ],
+        "start": 67.39
       }
     ],
     "audio": "audio/shibuya-scramble.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 120.0
   },
   {
     "id": "shibuya-myth-of-tomorrow",
@@ -4527,28 +4529,31 @@
         "text": "在京王井之頭線和 JR 澀谷站之間的通道，抬頭看這面超大的壁畫。這是岡本太郎的《明日的神話》。\n岡本太郎就是做大阪萬博「太陽之塔」的那位藝術家，而這幅畫跟太陽之塔是同時期創作、被視為一對的代表作。\n它畫的是什麼？是原子彈爆炸的瞬間。靈感來自一九五四年，日本漁船「第五福龍丸」被美國的氫彈試爆波及的事件。畫的右邊就有第五福龍丸。岡本太郎在一九六八年接受訪問時說，他想表達的是：原子彈爆炸讓世界陷入混亂，但人類會跨越這個災難和命運，開創未來。他的伴侶岡本敏子則說，畫中被火燒的骷髏張大嘴在笑，是人類把憤怒當成驕傲爆發出來的樣子。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%97%A5%E3%81%AE%E7%A5%9E%E8%A9%B1"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "這幅畫的身世非常曲折。\n它是一九六八年為了墨西哥奧運，替墨西哥市中心一棟正在蓋的四十四層大飯店畫的，岡本太郎在一九六八到一九六九年間在墨西哥完成。壁畫畫好了，只差簽名交給業主，可是飯店一直沒蓋好，聯絡也斷了。一九七〇年前後，經營飯店的公司倒閉，壁畫從此下落不明，據說輾轉在有屋頂的建材堆放場之間流浪。\n岡本敏子一直在找它，認為這是太郎最大也最好的傑作。終於在二〇〇三年九月，在墨西哥的一個建材堆放場找到了，見到時顏料幾乎都還在。二〇〇五年壁畫被拆解、打包準備運回日本，可是就在這時候，敏子突然過世了，沒能看到它重見天日。\n修好以後要放哪裡？太陽之塔所在的吹田市、原爆受害地的廣島和長崎，還有澀谷區都來爭取。最後選了澀谷 Mark City 的連通道，理由是這裡適合讓不是專程來看畫的人，也能偶然遇見它。據說裝上去的時候，只要稍微斜一點點，就剛好塞進牆面，好像這個地方本來就是為它預留的。\n岡本太郎主張「讓每個人都能免費接觸藝術」，全國有七十多件他的公共藝術，這幅是其中的頂點。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%97%A5%E3%81%AE%E7%A5%9E%E8%A9%B1"
-        ]
+        ],
+        "start": 47.85
       },
       {
         "kind": "gossip",
         "text": "二〇一一年五月，有人在壁畫的一角偷偷貼了一塊合板，上面畫著讓人聯想到福島核電廠事故的圖，當天就被警方拿掉。後來年輕藝術團體 Chim↑Pom 承認是他們做的，三名成員被移送。\n故事沒有就這樣結束：之後岡本太郎紀念館的館長反而和他們交流，二〇一三年還在紀念館辦了 Chim↑Pom 的展覽。\n另外，壁畫在二〇二三年十月開始大規模修復，因為已經掛了十五年，傷損越來越嚴重。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%97%A5%E3%81%AE%E7%A5%9E%E8%A9%B1"
-        ]
+        ],
+        "start": 124.91
       }
     ],
     "audio": "audio/shibuya-myth-of-tomorrow.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 153.0
   },
   {
     "id": "shibuya-parco",
@@ -4569,21 +4574,23 @@
         "text": "這棟是澀谷 PARCO，也是 PARCO 全國業績最大的旗艦店。\n它在一九七三年六月開幕，維基百科說它是「二十世紀澀谷文化的代名詞」。澀谷之所以變成現在這種年輕人、流行文化的街，PARCO 是關鍵之一。\nPARCO 當年很會「造街」。它不只蓋百貨公司，還幫周圍的路取名字：「公園通」、「西班牙坂」、「風琴坂」，這些時髦的街名都跟 PARCO 的造街策略有關。\n後來 PARCO 越蓋越多棟：Part1、Part2、Part3，還有一棟小的叫「QUATTRO」，因為太小了不好意思叫 Part4，就用義大利文的「四」。現在連鎖 Live House「CLUB QUATTRO」的名字，就是從這棟來的。Part1 的九樓還有劇場，就是現在的 PARCO 劇場。\n二〇一六年八月，因為建築老舊，PARCO 關門改建，二〇一九年十一月重新開幕，變成地上二十層的大樓。新的 PARCO 不再只鎖定年輕人，口號是「不分年齡、不分性別、國際化」。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%83%91%E3%83%AB%E3%82%B3"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "你今天要逛的六樓，是新 PARCO 最有名的一層：寶可夢中心、任天堂第一間直營店 Nintendo TOKYO、JUMP SHOP、CAPCOM STORE 全部擠在一起，整層就是日本漫畫、動畫、遊戲文化的展示櫥窗。\n另外有兩個小地方可以注意：一是舊 Part1 和 Part3 之間，現在多了一條叫「中澀通」的行人專用通道，二十四小時都可以走。二是十樓有屋頂庭園，逛累了可以上去吹吹風。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%83%91%E3%83%AB%E3%82%B3"
-        ]
+        ],
+        "start": 52.07
       }
     ],
     "audio": "audio/shibuya-parco.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 76.9,
     "photo_source": "Shibuya_Parco_2020.jpg"
   },
   {
@@ -4605,7 +4612,8 @@
         "text": "從十字路口往西北延伸的這條街，就是澀谷中心街。餐廳、速食店、服飾店、卡拉 OK 什麼都有，年輕人特別多。\n你知道嗎？你腳底下其實是一條河。中心街是把以前的宇田川加蓋成暗渠以後，在上面做出來的路。一九五五年左右開始土地重劃以前，這裡擠滿了住宅和商店。\n二〇一一年，中心街的主要道路還改名叫「籃球街」。原因是這裡曾經以不良少年聚集出名，為了改變形象，就換了一個運動感的名字。不過大部分的人好像還是叫它中心街。\n一九九七年颱風來襲時，中心街入口那個重達四噸的舊拱門招牌被強風吹倒，好幾個人被壓在下面，還造成一人死亡。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E8%A1%97"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -4613,21 +4621,23 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E5%9D%82",
           "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%83%91%E3%83%AB%E3%82%B3"
-        ]
+        ],
+        "start": 49.97
       },
       {
         "kind": "gossip",
         "text": "一個都市傳說：以前西班牙坂的餐廳附近放了一尊女神像，據說只要把寫著喜歡的人名字的大頭貼貼在上面，戀愛就會成功。不過那尊女神像現在已經不在了。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E5%9D%82"
-        ]
+        ],
+        "start": 91.89
       }
     ],
     "audio": "audio/shibuya-center-gai.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 103.4
   },
   {
     "id": "shibuya-dogenzaka-miyamasuzaka",
@@ -4649,21 +4659,23 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%81%93%E7%8E%84%E5%9D%82",
           "https://ja.wikipedia.org/wiki/%E5%AE%AE%E7%9B%8A%E5%9D%82"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
         "text": "再來是西邊的道玄坂，就是從八公口往 109 方向往上爬的那條坡，坡底就是澀谷站，兩旁是 109 等東急系的店。\n道玄坂的名字由來有好幾種說法，最有戲劇性的是「山賊說」。\n江戶末期的《江戶名所圖會》記載了民間的說法：鎌倉時代的名將和田義盛，在一二一三年被北條氏消滅，和田一族的大和田道玄帶著殘黨，躲在這裡的洞窟，在坡上專門打劫路過的旅人，搶衣服搶錢財。所以這條坡就叫「道玄坂」。\n另一種說法比較平淡：道玄是一位和尚，以前這裡有一間「道玄寺」，所以坡就叫道玄坂。也有人說道玄是相模澀谷氏的殘黨。總之說法不一。\n想想看，八百年前在這裡搶劫旅人的山賊，現在大概會很驚訝，這條坡變成全東京人最多的地方之一。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%81%93%E7%8E%84%E5%9D%82"
-        ]
+        ],
+        "start": 50.89
       }
     ],
     "audio": "audio/shibuya-dogenzaka-miyamasuzaka.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 107.3,
     "photo_source": "Dōgenzaka_at_night_2024.JPG"
   },
   {
@@ -4685,21 +4697,23 @@
         "text": "從澀谷站往東南走幾分鐘，高樓之間突然出現一座安靜的神社，這是金王八幡宮。這裡跟在澀谷一帶稱霸的「澀谷氏」大有關係。\n根據神社的說法，它是一〇九二年由平武綱創建的。武綱跟著源賴義、源義家父子打過東北的前九年之役和後三年之役，也叫河崎基家。他的兒子重家，據說得到堀河天皇賜姓「澀谷」，在這裡蓋了澀谷城，成為澀谷氏的祖先。所以神社這塊地，就是傳說中澀谷城的所在，境內還有一塊「傳澀谷城之石」。\n那「金王」兩個字是什麼意思？相傳重家的長子常光，是在這間神社祈願以後，作為金剛夜叉明王的化身出生的，所以叫「金王丸」，神社也跟著叫金王八幡宮。一開始其實只叫「澀谷八幡」。\n江戶時代，這間神社很受德川將軍家信仰。據說三代將軍德川家光的奶媽春日局，和家光的老師青山忠俊，捐建了神門和社殿。現在的本殿和拜殿是一六一二年蓋的，是澀谷區指定的文化財，社殿上有貘、老虎、獅子的雕刻，可以找找看。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%87%91%E7%8E%8B%E5%85%AB%E5%B9%A1%E5%AE%AE"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
         "text": "境內有一棵「金王櫻」，是江戶郊外三大名木之一，也畫在《江戶名所圖會》裡。相傳跟源賴朝有關，現在是澀谷區指定的天然紀念物。一月去看不到花，不過可以想像一下，江戶人特地跑到郊外來賞這棵櫻花的樣子。\n另外，境內還有「金王丸影堂」，就是供奉金王丸的小堂。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E9%87%91%E7%8E%8B%E5%85%AB%E5%B9%A1%E5%AE%AE"
-        ]
+        ],
+        "start": 62.81
       }
     ],
     "audio": "audio/shibuya-konno-hachimangu.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 82.6
   },
   {
     "id": "shibuya-miyashita-park",
@@ -4720,14 +4734,15 @@
         "text": "這條長長的建築叫 MIYASHITA PARK，全長大約三百三十公尺，夾在 JR 山手線和明治通之間。最特別的是：公園在屋頂上。下面三層是商場，北端是一棟十八層的飯店，渋谷區立宮下公園則被搬到大約十七公尺高、四層樓左右的屋頂。\n這個公園的歷史很曲折。一九五三年，它在當時的「宮下町」開園，那時還是平地的普通公園。一九六六年，車越來越多，附近的澀谷川也被加蓋，公園就被墊高到人工地盤上，下面變停車場，號稱「東京第一座空中公園」。\n一九九〇年代以後，公園老舊，也有很多遊民住在這裡。二〇〇九年，澀谷區把公園的命名權賣給 Nike 日本，整修費全部由 Nike 出，還打算蓋收費設施。結果引來很大的反對：有人說公共公園被私人企業拿去打廣告，也有人說是在趕走遊民。反對派甚至佔領公園，二〇一〇年九月區公所強制執行，二〇一一年四月公園重新開幕那天，還有人在門口抗議，警察都出動了。後來 Nike 在二〇一七年提前解約。\n再後來，因為耐震不足、老化、無障礙動線不夠，區公所和民間合作整個改建，就變成你現在看到的樣子：屋頂公園有沙灘足球場、滑板場、攀岩牆，北邊還有一千平方公尺的草坪。\n小知識：屋頂的運動設施，不是澀谷區民的話，價格要加倍。",
         "sources": [
           "https://ja.wikipedia.org/wiki/MIYASHITA_PARK"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/shibuya-miyashita-park.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 86.1,
     "photo_source": "MIYASHITA_PARK_2025年1月22日の渋谷_202501221307_IMG_2538.jpg"
   },
   {
@@ -4749,7 +4764,8 @@
         "text": "歡迎來到中野百老匯。它是日本第一棟把購物中心和住宅合在一起的建築，地下三層、地上十層，地下一樓到四樓是商場，五樓以上是住宅。\n它是怎麼蓋起來的？以前從中野站北口出來的商店街，就是你剛剛走過的中野 Sun Mall，走到這裡就是死路，前面是一片擠在一起的木造房子。地方上的人想把商店街延伸出去，可是資金不夠，計畫卡住，後來由開發商「東京 Coop 販賣」接手。\n過程很辛苦：開發商一直缺錢，地方商店街反對，要收購的土地裡還有跟乃木希典有關的地，地主也反對。總之一關一關過，一九六六年終於開幕。可是剛好碰上一九六四年東京奧運以後的不景氣，賣了很久才賣完，開發商累到從此退出房地產業。\n你走在裡面會覺得天花板很低、走廊轉來轉去，很容易迷路，對吧？這是有原因的。當時新的建築法快要上路，開發商趕在舊法還適用的時候設計，高度壓在法律上限的三十一公尺，然後把天花板做低、樓層數做多、走廊減到最少，盡量多賣一點面積。迷宮感就是這樣來的。\n樓上的住宅其實是照高級公寓設計的，鋪紅地毯的室內走廊，屋頂有只有住戶能去的庭園和戶外泳池。一九六〇年代後半到七〇年代，藝人兼政治人物青島幸男、歌手澤田研二都在這裡住過。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -4757,14 +4773,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4",
           "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91"
-        ]
+        ],
+        "start": 85.75
       }
     ],
     "audio": "audio/nakano-broadway.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 152.5,
     "photo_source": "Nakano_broadway_entrance.JPG"
   },
   {
@@ -4789,7 +4806,8 @@
           "https://ja.wikipedia.org/wiki/%E7%94%9F%E9%A1%9E%E6%86%90%E3%82%8C%E3%81%BF%E3%81%AE%E4%BB%A4",
           "https://www.nakano-kanko.com/tourism/nakanoinuyashiki/",
           "https://citywalk2020.hatenablog.com/entry/2025/05/18/171800"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
@@ -4797,14 +4815,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B0%8F%E5%B1%8B_%28%E6%B1%9F%E6%88%B8%E5%B9%95%E5%BA%9C%29",
           "https://citywalk2020.hatenablog.com/entry/2025/05/18/171800"
-        ]
+        ],
+        "start": 87.4
       }
     ],
     "audio": "audio/nakano-inuyashiki.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 127.3
   },
   {
     "id": "karuizawa-prince-ski",
@@ -4826,21 +4845,23 @@
         "text": "歡迎來到輕井澤王子滑雪場。它最厲害的地方是位置：北陸新幹線的輕井澤站、大型購物中心王子購物廣場，三個幾乎貼在一起。下了新幹線就能滑雪，全日本都很少見。\n不過你可能不知道：輕井澤其實不太下雪。這裡冬天很冷，但降雪不多，所以雪道主要靠人工造雪機和人工降雪機做出來。也因為靠機器，它每年開得很早，大約十一月初就開了，戶外滑雪場裡，全國只有靜岡的 Snow Town Yeti 比它早。\n這裡一九七三年開業，標高差不大，大多是初級到中級的雪道，男女老少都適合。現在有九座纜車、十條雪道，單板也可以滑全區。因為交通方便，廠商也常在這裡辦新款雪具的試乘會。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E8%BB%BD%E4%BA%95%E6%B2%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "你滑的這座山叫矢崎山，其實是人工整地出來的地形。\n早在外國人來輕井澤避暑的年代，這裡就是有名的健行地點。山頂可以眺望附近的群山，外國避暑客叫它「Prospect Point」，展望點。一九一四年，被稱為「日本阿爾卑斯之父」的英國傳教士兼登山家沃爾特・韋斯頓，也來過這座山。\n所以當你坐纜車往上的時候，可以想像一下，一百多年前那些外國人，也是在這裡爬山看風景的。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E8%BB%BD%E4%BA%95%E6%B2%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4"
-        ]
+        ],
+        "start": 45.36
       }
     ],
     "audio": "audio/karuizawa-prince-ski.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 72.3,
     "photo_source": "Prince_Snow_Resort_Karuizawa.JPG"
   },
   {
