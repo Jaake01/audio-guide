@@ -3877,8 +3877,8 @@
       }
     ],
     "audio": "audio/kudanshita-joutoumyoudai.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/kudanshita-joutoumyoudai.webp",
+    "photo_credit": " / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E7%87%88%E6%98%8E%E5%8F%B0.jpeg",
     "verified": false,
     "duration": 50.1,
     "photo_source": "常燈明台.jpeg"
@@ -3965,8 +3965,8 @@
       }
     ],
     "audio": "audio/tokyo-daijingu.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/tokyo-daijingu.webp",
+    "photo_credit": "江戸村のとくぞう / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Tokyo_Daijingu_2019e.jpg",
     "verified": false,
     "duration": 103.7,
     "photo_source": "Tokyo_Daijingu_2019e.jpg"
@@ -4140,8 +4140,8 @@
       }
     ],
     "audio": "audio/setagaya-line.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/setagaya-line.webp",
+    "photo_credit": "Yaguchi / GFDL / https://commons.wikimedia.org/wiki/File:Tokyu-EC300-3.jpg",
     "verified": false,
     "duration": 120.9,
     "photo_source": "Tokyu-EC300-3.jpg"
@@ -4181,8 +4181,8 @@
       }
     ],
     "audio": "audio/setagaya-gotokuji.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/setagaya-gotokuji.webp",
+    "photo_credit": " / GFDL / https://commons.wikimedia.org/wiki/File:G%C5%8Dtoku-ji.jpg",
     "verified": false,
     "duration": 140.5,
     "photo_source": "Gōtoku-ji.jpg"
@@ -4297,8 +4297,8 @@
       }
     ],
     "audio": "audio/shimokitazawa-town.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimokitazawa-town.webp",
+    "photo_credit": "Aw1805 / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Shimokitazawa_Street_2015.jpg",
     "verified": false,
     "duration": 246.4,
     "photo_source": "Shimokitazawa_Street_2015.jpg"
@@ -4367,8 +4367,8 @@
       }
     ],
     "audio": "audio/shimokitazawa-kitazawa-hachiman.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimokitazawa-kitazawa-hachiman.webp",
+    "photo_credit": "Kentin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Kitazawa_hachiman_shrine_setagaya_2014.jpg",
     "verified": false,
     "duration": 96.9,
     "photo_source": "Kitazawa_hachiman_shrine_setagaya_2014.jpg"
@@ -4413,8 +4413,8 @@
       }
     ],
     "audio": "audio/shimokitazawa-shinganji.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimokitazawa-shinganji.webp",
+    "photo_credit": "Kentin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Shinganji_temple_setagaya_tokyo_2014.jpg",
     "verified": false,
     "duration": 155.8,
     "photo_source": "Shinganji_temple_setagaya_tokyo_2014.jpg"
@@ -4467,8 +4467,8 @@
       }
     ],
     "audio": "audio/shibuya-hachiko.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-hachiko.webp",
+    "photo_credit": "Unknown / Public domain / https://commons.wikimedia.org/wiki/File:Faithful_Dog_Hachiko_Photo.png",
     "verified": false,
     "duration": 217.8,
     "photo_source": "Faithful_Dog_Hachiko_Photo.png"
@@ -4587,8 +4587,8 @@
       }
     ],
     "audio": "audio/shibuya-parco.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-parco.webp",
+    "photo_credit": "Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Shibuya_Parco_2020.jpg",
     "verified": false,
     "duration": 76.9,
     "photo_source": "Shibuya_Parco_2020.jpg"
@@ -4672,8 +4672,8 @@
       }
     ],
     "audio": "audio/shibuya-dogenzaka-miyamasuzaka.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-dogenzaka-miyamasuzaka.webp",
+    "photo_credit": "Freddickfix / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:D%C5%8Dgenzaka_at_night_2024.JPG",
     "verified": false,
     "duration": 107.3,
     "photo_source": "Dōgenzaka_at_night_2024.JPG"
@@ -4778,8 +4778,8 @@
       }
     ],
     "audio": "audio/nakano-broadway.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/nakano-broadway.webp",
+    "photo_credit": "User:Kentin / GFDL / https://commons.wikimedia.org/wiki/File:Nakano_broadway_entrance.JPG",
     "verified": false,
     "duration": 152.5,
     "photo_source": "Nakano_broadway_entrance.JPG"
@@ -4889,8 +4889,8 @@
       }
     ],
     "audio": "audio/karuizawa-prince-shopping-plaza.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/karuizawa-prince-shopping-plaza.webp",
+    "photo_credit": "663highland / GFDL / https://commons.wikimedia.org/wiki/File:KPSP06s3200.jpg",
     "verified": false,
     "duration": 60.0,
     "photo_source": "KPSP06s3200.jpg"
@@ -5293,14 +5293,15 @@
         "text": "這一帶是星野溫泉，現在由星野度假村經營，有日歸溫泉「蜻蜓之湯」、商店街「榆樹街小鎮」、餐廳「村民食堂」、旅館「虹夕諾雅 輕井澤」。\n它以前叫「赤岩礦泉」，據說是去草津溫泉泡完以後，最後收尾泡的溫泉之一。\n一九一三年，經營製絲業的星野嘉助在這裡鑽井，挖出了高溫的溫泉，溫泉就用他的姓改名叫「星野溫泉」。隔年，一九一四年，開了一間獨棟的星野溫泉旅館，當時叫「明星館」，據說名字是詩人與謝野鐵幹、與謝野晶子夫妻取的。\n因為在避暑勝地，很多文人來這裡住。一九二一年，北原白秋、與謝野夫妻、內村鑑三等人，在這裡辦了「藝術自由教育講習會」，就是高原教會的起點。一九五七、一九五八年，這裡還辦過現代音樂祭。\n二〇〇二年，日歸溫泉蜻蜓之湯開幕。二〇〇三年，老旅館關門，重新整修以後，二〇〇五年變成「虹夕諾雅 輕井澤」。二〇〇九年，榆樹街小鎮開幕。\n溫泉的水溫大約四十一度，泉質是鈉碳酸氫鹽、氯化物泉。泡完溫泉，可以去榆樹街小鎮逛逛。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E6%B8%A9%E6%B3%89"
-        ]
+        ],
+        "start": 0.0
       }
     ],
     "audio": "audio/naka-karuizawa-hoshino-onsen.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 67.1,
     "photo_source": "160730_Hoshino_Onsen_Karuizawa_Nagano_pref_Japan02s3.jpg"
   },
   {
@@ -5325,21 +5326,23 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B2%93%E6%8E%9B%E5%AE%BF",
           "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%BB%BD%E4%BA%95%E6%B2%A2%E9%A7%85"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "gossip",
         "text": "如果你看過日本的老時代劇，可能聽過「沓掛時次郎」這個名字。他是作家長谷川伸筆下的流浪俠客，被拍成舞台劇和電影《沓掛時次郎 遊俠一匹》。附近的長倉神社後面，還有一座「沓掛時次郎之碑」，上面刻著一段很有江湖味的話，大意是：「千兩萬兩也不低頭的骨氣，一碰上人情就軟了。在淺間山三道煙的下面，男子漢沓掛時次郎。」",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%B2%93%E6%8E%9B%E5%AE%BF"
-        ]
+        ],
+        "start": 72.67
       }
     ],
     "audio": "audio/naka-karuizawa-kutsukake.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 98.9,
     "photo_source": "Kisokaido19_Kutsukake.jpg"
   },
   {
@@ -5365,7 +5368,8 @@
           "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E9%A7%85",
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.keisei.co.jp/keisei/tetudou/accessj/keisei-narita.php"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -5374,7 +5378,8 @@
           "https://ja.wikipedia.org/wiki/%E6%88%90%E5%AE%97%E9%9B%BB%E6%B0%97%E8%BB%8C%E9%81%93",
           "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%88%90%E6%88%90%E7%94%B0%E9%A7%85",
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA"
-        ]
+        ],
+        "start": 86.58
       },
       {
         "kind": "gossip",
@@ -5382,14 +5387,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E9%A7%85",
           "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%88%90%E6%88%90%E7%94%B0%E9%A7%85"
-        ]
+        ],
+        "start": 165.95
       }
     ],
     "audio": "audio/narita-station.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 218.9,
     "photo_source": "Keisei_Narita_Station_sandou_2024.jpg"
   },
   {
@@ -5413,7 +5419,8 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://maruchiba.jp/gourmet/feature/detail_396.html",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00437.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -5422,21 +5429,23 @@
           "https://maruchiba.jp/gourmet/feature/detail_396.html",
           "https://www.mlit.go.jp/tagengo-db/H30-00444.html",
           "https://www.tv-tokyo.co.jp/adomachi/backnumber/20130112/83831.html"
-        ]
+        ],
+        "start": 69.51
       },
       {
         "kind": "gossip",
         "text": "走在表參道上，可以留意一下路邊的小石像，有十二生肖的動物，也有詩人的雕像。國土交通省的觀光資料就提到，在參道上可以找到這些干支動物像和有名詩人的石像。一邊走一邊找自己的生肖，也是一個小樂趣。",
         "sources": [
           "https://www.mlit.go.jp/tagengo-db/common/001551949.pdf"
-        ]
+        ],
+        "start": 118.16
       }
     ],
     "audio": "audio/narita-omotesando.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 133.3,
     "photo_source": "Narita_Altstadt_1.jpg"
   },
   {
@@ -5460,7 +5469,8 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.mlit.go.jp/tagengo-db/H30-00418.html",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00419.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
@@ -5470,14 +5480,15 @@
           "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%9C%98%E5%8D%81%E9%83%8E_%28%E5%88%9D%E4%BB%A3%29",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00419.html",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00437.html"
-        ]
+        ],
+        "start": 73.83
       }
     ],
     "audio": "audio/narita-yakushido.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 128.0,
     "photo_source": "Narita-san_Yakushi-do_01.jpg"
   },
   {
@@ -5500,7 +5511,8 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E7%BE%8A%E7%BE%B9%E8%B3%87%E6%96%99%E9%A4%A8",
           "https://intojapanwaraku.com/travel/286825/"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -5508,14 +5520,15 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E7%BE%8A%E7%BE%B9%E8%B3%87%E6%96%99%E9%A4%A8",
           "https://www.gltjp.com/ja/directory/item/11914/"
-        ]
+        ],
+        "start": 73.12
       }
     ],
     "audio": "audio/narita-yokan-museum.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null
+    "duration": 120.3
   },
   {
     "id": "narita-somon",
@@ -5538,7 +5551,8 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.mlit.go.jp/tagengo-db/H30-00406.html",
           "https://www.tv-tokyo.co.jp/adomachi/backnumber/20130112/83880.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
@@ -5548,14 +5562,15 @@
           "https://www.mlit.go.jp/tagengo-db/en/H30-00406.html",
           "https://www.naritasan.or.jp/pray/omamori_search/",
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA"
-        ]
+        ],
+        "start": 56.79
       }
     ],
     "audio": "audio/narita-somon.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 121.5,
     "photo_source": "Narita_Shinsho-ji_Somon_01.jpg"
   },
   {
@@ -5579,21 +5594,23 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.gltjp.com/zh-hant/article/item/20425/",
           "https://www.mlit.go.jp/tagengo-db/common/001551941.pdf"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
         "text": "仁王門有一個成田山最有名的傳說，跟一種護身符有關，叫「身代札」，意思是「替身護身符」。\n故事是這樣的：一八三一年三月，仁王門正要舉行上樑儀式，有一位木匠叫辰五郎，從大約十七公尺高的鷹架上摔了下來。照理說這個高度摔下來，不死也重傷，結果他只是覺得痛，身上一點傷都沒有。大家一看，他身上帶的成田山護身符，裂成了兩半。大家都說，是護身符代替他受了這一摔。\n這就是成田山「替身護身符」的由來，在境內的護身符授與所也掛著這個故事。\n這個傳說後來還有一段比較沉重的延續。明治以後，從甲午戰爭的時候開始，替身護身符被軍人們當成「擋子彈的護身符」，非常流行。到了二次大戰前，很多部隊的士兵都來成田山參拜，把護身符帶在身上。\n所以下次你在成田山看到各種護身符，可以想想這位一百九十多年前摔下來的木匠辰五郎。不過當然，故事是傳說，爬石階的時候還是要自己小心。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA"
-        ]
+        ],
+        "start": 53.83
       }
     ],
     "audio": "audio/narita-niomon.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 119.6,
     "photo_source": "Narita_Shinsho-ji_Niomon_1.jpg"
   },
   {
@@ -5617,7 +5634,8 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.mlit.go.jp/tagengo-db/H30-00404.html",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00429.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "legend",
@@ -5625,21 +5643,23 @@
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.mlit.go.jp/tagengo-db/H30-00404.html"
-        ]
+        ],
+        "start": 93.31
       },
       {
         "kind": "gossip",
         "text": "因為這段歷史，有一個很有名的說法：拜平將門的人，不要來成田山。\n平將門死後，在東京反而被當成神來祭拜，像神田明神和築土神社，都供奉著將門。據說這些神社的信眾，有些人到現在都避免來成田山參拜，畢竟成田山當初就是為了打倒將門才蓋的。\n這個恩怨還真的影響過電視。每年二月節分，成田山都會辦盛大的撒豆活動，請當年 NHK 大河劇的演員來撒豆。可是一九七六年的大河劇《風與雲與彩虹》，主角剛好就是平將門，於是那年飾演將門的加藤剛和其他演員，都沒有參加成田山的撒豆。\n還有一個節分的小知識：一般日本人撒豆會喊「鬼は外，福は內」，鬼出去、福進來。但在成田山只喊「福は內」，因為在不動明王面前，連鬼都會改過向善，所以這裡沒有鬼可以趕。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA"
-        ]
+        ],
+        "start": 146.38
       }
     ],
     "audio": "audio/narita-daihondo.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 202.4,
     "photo_source": "Naritasan-Shinshoji-Temple-2008.jpg"
   },
   {
@@ -5663,21 +5683,23 @@
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA",
           "https://www.mlit.go.jp/tagengo-db/H30-00407.html",
           "https://www.mlit.go.jp/tagengo-db/en/H30-00408.html"
-        ]
+        ],
+        "start": 0.0
       },
       {
         "kind": "history",
         "text": "三重塔前面還有一座小建築，叫一切經藏，一七二二年蓋的，比三重塔晚十年。裡面有一座可以轉動的大書架，叫「輪藏」，收藏著整套佛經「一切經」。\n另外，三重塔旁邊以前還有一座建築，叫第一額堂，是第七代市川團十郎捐的。很可惜，一九六五年六月十八日，它被人縱火燒光了。成田市後來就把六月十八日訂為市裡自己的文化財防火日，提醒大家保護這些老建築。三重塔能平安留到今天，其實也不是理所當然的事。",
         "sources": [
           "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8B%9D%E5%AF%BA"
-        ]
+        ],
+        "start": 80.66
       }
     ],
     "audio": "audio/narita-sanjunoto.mp3",
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": null,
+    "duration": 114.0,
     "photo_source": "3_storied_pagoda_naritasan_temple_in_Narita,_Japan.jpg"
   },
   {
