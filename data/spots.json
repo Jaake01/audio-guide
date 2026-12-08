@@ -5442,8 +5442,8 @@
       }
     ],
     "audio": "audio/narita-omotesando.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-omotesando.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Altstadt_1.jpg",
     "verified": false,
     "duration": 133.3,
     "photo_source": "Narita_Altstadt_1.jpg"
@@ -5485,8 +5485,8 @@
       }
     ],
     "audio": "audio/narita-yakushido.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-yakushido.webp",
+    "photo_credit": "tak1701d / GFDL / https://commons.wikimedia.org/wiki/File:Narita-san_Yakushi-do_01.jpg",
     "verified": false,
     "duration": 128.0,
     "photo_source": "Narita-san_Yakushi-do_01.jpg"
@@ -5607,8 +5607,8 @@
       }
     ],
     "audio": "audio/narita-niomon.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-niomon.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Shinsho-ji_Niomon_1.jpg",
     "verified": false,
     "duration": 119.6,
     "photo_source": "Narita_Shinsho-ji_Niomon_1.jpg"
@@ -5656,8 +5656,8 @@
       }
     ],
     "audio": "audio/narita-daihondo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-daihondo.webp",
+    "photo_credit": "Hoku-sou-san / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Naritasan-Shinshoji-Temple-2008.jpg",
     "verified": false,
     "duration": 202.4,
     "photo_source": "Naritasan-Shinshoji-Temple-2008.jpg"
@@ -5696,8 +5696,8 @@
       }
     ],
     "audio": "audio/narita-sanjunoto.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-sanjunoto.webp",
+    "photo_credit": "Øyvind Holmstad / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:3_storied_pagoda_naritasan_temple_in_Narita%2C_Japan.jpg",
     "verified": false,
     "duration": 114.0,
     "photo_source": "3_storied_pagoda_naritasan_temple_in_Narita,_Japan.jpg"
@@ -5738,8 +5738,8 @@
       }
     ],
     "audio": "audio/narita-shakado.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-shakado.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Shinsho-ji_Shaka-do_1.jpg",
     "verified": false,
     "duration": 94.0,
     "photo_source": "Narita_Shinsho-ji_Shaka-do_1.jpg"
@@ -5780,8 +5780,8 @@
       }
     ],
     "audio": "audio/narita-gakudo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-gakudo.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Shinsho-ji_Gaku-do_1.jpg",
     "verified": false,
     "duration": 124.4,
     "photo_source": "Narita_Shinsho-ji_Gaku-do_1.jpg"
@@ -5831,8 +5831,8 @@
       }
     ],
     "audio": "audio/narita-komyodo.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-komyodo.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Shinsho-ji_Komyo-do_1.jpg",
     "verified": false,
     "duration": 134.0,
     "photo_source": "Narita_Shinsho-ji_Komyo-do_1.jpg"
@@ -5870,8 +5870,8 @@
       }
     ],
     "audio": "audio/narita-heiwa-daito.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-heiwa-daito.webp",
+    "photo_credit": "Guilhem Vellut from Annecy, France / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Great_Pagoda_of_Peace_%40_Naritasan_Shinshoji_Temple_%40_Narita_%2815073022360%29.jpg",
     "verified": false,
     "duration": 100.1,
     "photo_source": "Great_Pagoda_of_Peace_@_Naritasan_Shinshoji_Temple_@_Narita_(15073022360).jpg"
@@ -5903,8 +5903,8 @@
       }
     ],
     "audio": "audio/narita-ioden.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-ioden.webp",
+    "photo_credit": "tak1701d / GFDL / https://commons.wikimedia.org/wiki/File:Shinsho-ji_Io-den_201805.jpg",
     "verified": false,
     "duration": 72.1,
     "photo_source": "Shinsho-ji_Io-den_201805.jpg"
@@ -5936,8 +5936,8 @@
       }
     ],
     "audio": "audio/narita-park.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-park.webp",
+    "photo_credit": "Zairon / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Narita_Shinsho-ji_Garten_01.jpg",
     "verified": false,
     "duration": 70.6,
     "photo_source": "Narita_Shinsho-ji_Garten_01.jpg"
