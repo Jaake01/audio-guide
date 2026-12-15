@@ -4104,7 +4104,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 61.1
+    "duration": 61.1,
+    "photo_source": "Shoin-jinja-Mae_stn_-_June_2_2018.jpg"
   },
   {
     "id": "setagaya-line",
@@ -4216,7 +4217,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 68.2
+    "duration": 68.2,
+    "photo_source": "Setagaya_Castle_Park_01.jpg"
   },
   {
     "id": "setagaya-hachimangu",
@@ -4253,7 +4255,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 70.0
+    "duration": 70.0,
+    "photo_source": "Setagaya_hachimangu.JPG"
   },
   {
     "id": "shimokitazawa-town",
@@ -4332,7 +4335,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 92.9
+    "duration": 92.9,
+    "photo_source": "Honda_theater_shimokitazawa_2009.JPG"
   },
   {
     "id": "shimokitazawa-kitazawa-hachiman",
@@ -4508,7 +4512,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 120.0
+    "duration": 120.0,
+    "photo_source": "2018_Shibuya_Crossing.jpg"
   },
   {
     "id": "shibuya-myth-of-tomorrow",
@@ -4553,7 +4558,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 153.0
+    "duration": 153.0,
+    "photo_source": "Myth_of_Tomorrow.jpg"
   },
   {
     "id": "shibuya-parco",
@@ -4637,7 +4643,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 103.4
+    "duration": 103.4,
+    "photo_source": "渋谷センター街_2026年6月1日の渋谷_202606011451_IMG_7759.jpg"
   },
   {
     "id": "shibuya-dogenzaka-miyamasuzaka",
@@ -4713,7 +4720,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 82.6
+    "duration": 82.6,
+    "photo_source": "KonnoHachiman-Shrine-00.jpg"
   },
   {
     "id": "shibuya-miyashita-park",
@@ -4963,7 +4971,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 82.1
+    "duration": 82.1,
+    "photo_source": "160730_Karuizawa_Ohga_Hall_Karuizawa_Nagano_pref_Japan01s3.jpg"
   },
   {
     "id": "karuizawa-shiraito-falls",
@@ -4992,7 +5001,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 68.5
+    "duration": 68.5,
+    "photo_source": "Shiraito_Falls_Karuizawa.jpg"
   },
   {
     "id": "karuizawa-kyukaru-ginza",
@@ -5040,7 +5050,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 191.9
+    "duration": 191.9,
+    "photo_source": "Old_Karuizawa_ginza04s3200.jpg"
   },
   {
     "id": "karuizawa-st-paul-church",
@@ -5077,7 +5088,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 100.3
+    "duration": 100.3,
+    "photo_source": "220930_St._Paul's_Catholic_Church_Karuizawa_Nagano_pref_Japan01s3.jpg"
   },
   {
     "id": "karuizawa-tennis-court",
@@ -5270,7 +5282,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 66.5
+    "duration": 66.5,
+    "photo_source": "Ishinokyoukai01.jpg"
   },
   {
     "id": "naka-karuizawa-hoshino-onsen",
@@ -5528,7 +5541,8 @@
     "photo": null,
     "photo_credit": null,
     "verified": false,
-    "duration": 120.3
+    "duration": 120.3,
+    "photo_source": "Narita-yokan-museum,Narita-city,Japan.JPG"
   },
   {
     "id": "narita-somon",

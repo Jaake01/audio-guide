@@ -50,7 +50,9 @@ https://claude.ai/artifact/DMc9RhM1Q8Bh3DDxvGofqw （「2027 東京輕井澤行�
 - 這個雲端環境連不到 en.wikipedia.org、很多官網；web-fetch 工具也一樣。查不到就用日文維基百科＋WebSearch 的結果。
 - 在雲端環境用 `python3 -m http.server` 測 App 時 mp3 不能跳轉（不支援 Range），要用支援 Range 的伺服器。
 
-## 目前進度（2026/11/27）
+## 目前進度（2026/12/15）
+
+- 2026/12/15：已寫稿的 141 個景點語音全部做好（另有 3 筆測試假資料）。補了 14 個景點的 `photo_source`；新喜樂、末源、中野犬屋敷遺址在 Commons 找不到照片，`photo` 維持 `null`。
 
 - 已完成：鶴岡八幡宮、川越 24 個、鎌倉・江之島 17 個（語音都做好了）。
 - 1/23 築地・濱離宮・新橋・人形町・淺草・上野 30 個：稿子已寫好，語音等 GitHub Actions（一天 10 個，約 3 天）。
