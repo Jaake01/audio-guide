@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """用 Gemini（免費方案）把音訊聽寫成文字（原本的語言，不翻譯），用來檢查 TTS 有沒有念錯語言、多念或漏念。
-用法：python3 scripts/transcribe.py audio/test-a.mp3
+用法：python3 scripts/transcribe.py audio/<景點id>.mp3
 """
 import base64, json, os, re, sys, time, urllib.error, urllib.request
 

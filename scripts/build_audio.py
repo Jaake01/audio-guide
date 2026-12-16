@@ -10,7 +10,7 @@ sections[].start（播放器靠它跳段）；總長度寫進 duration。
 
 用法：
   python3 scripts/build_audio.py              # 只做還沒有 mp3 的景點
-  python3 scripts/build_audio.py --id test-a  # 指定景點（會重做）
+  python3 scripts/build_audio.py --id kawagoe-ichibangai  # 指定景點（會重做）
   python3 scripts/build_audio.py --force      # 全部重做
 當天額度用完時會存好進度並結束，隔天再跑同一個指令就會接著做。
 """
