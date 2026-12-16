@@ -72,7 +72,13 @@
   const typeOf = (sp) => TYPES[sp.type] || TYPES.other;
   const gmapsUrl = (sp) => `https://www.google.com/maps/search/?api=1&query=${sp.lat},${sp.lng}`;
   const areaOf = (sp) => state.areas.find((a) => a.id === sp.area);
-  const tagsOf = (sp) => sp.sections.map((s) => KINDS[s.kind] || s.kind).join(" · ");
+  const tagsOf = (sp) => [...new Set(sp.sections.map((s) => KINDS[s.kind] || s.kind))].join(" · ");
+  // 相鄰、同一種的段落合成一組（同一個分類分兩段寫時，只顯示一個標籤）
+  const secGroups = (sp) => sp.sections.reduce((g, s, i) => {
+    const last = g[g.length - 1];
+    if (last && last.kind === s.kind) last.end = i; else g.push({ kind: s.kind, start: i, end: i });
+    return g;
+  }, []);
   const spotIndex = (sp) => state.spots.indexOf(sp);
 
   function localDate(d = new Date()) {
@@ -331,65 +337,98 @@
   }
   function renderMap() {
     setTab("map", "地圖");
-    if (!CFG.MAPS_API_KEY) {
-      view.innerHTML = `<header class="head"><h1>地圖</h1></header>
-        <p class="note">還沒設定 Google Maps 金鑰（js/config.js），先用卡片清單代替地圖。</p>
-        <ul class="list">${state.spots.map((sp) => `<li>${mapCardHtml(sp, true)}</li>`).join("")}</ul>`;
-      return;
-    }
     view.innerHTML = `<div class="map-wrap"><div id="map-canvas"></div>
       <div class="map-top"><button class="icon-btn" id="map-me" aria-label="回到目前位置">${ICON.locate}</button></div>
       <div id="map-card-slot"></div></div>`;
-    loadMaps().then(drawMap).catch(() => {
-      view.innerHTML = `<header class="head"><h1>地圖</h1></header><p class="note warn">Google 地圖載入失敗（可能是離線或金鑰限制）。</p>`;
+    loadLeaflet().then(drawMap).catch(() => {
+      view.innerHTML = `<header class="head"><h1>地圖</h1></header>
+        <p class="note warn">地圖載入失敗（可能是離線），先用卡片清單代替。</p>
+        <ul class="list">${state.spots.map((sp) => `<li>${mapCardHtml(sp, true)}</li>`).join("")}</ul>`;
     });
   }
-  let mapsPromise;
-  function loadMaps() {
-    if (window.google?.maps) return Promise.resolve();
-    mapsPromise ||= new Promise((resolve, reject) => {
-      window.__mapsReady = resolve;
+  // 地圖用 Leaflet（放在 vendor/leaflet）＋ OpenStreetMap 圖磚，不需要金鑰
+  let leafletPromise;
+  function loadLeaflet() {
+    if (window.L) return Promise.resolve();
+    leafletPromise ||= new Promise((resolve, reject) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet"; css.href = "vendor/leaflet/leaflet.css";
+      document.head.appendChild(css);
       const s = document.createElement("script");
-      s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(CFG.MAPS_API_KEY)}&callback=__mapsReady&language=zh-TW`;
-      s.async = true; s.onerror = () => { mapsPromise = null; reject(); };
+      s.src = "vendor/leaflet/leaflet.js";
+      s.onload = resolve; s.onerror = () => { leafletPromise = null; reject(); };
       document.head.appendChild(s);
     });
-    return mapsPromise;
+    return leafletPromise;
   }
+  let mapWatch = null;
   async function drawMap() {
     const el = $("#map-canvas");
     if (!el) return;
     if (!state.pos && !state.posError) await locate();
-    const g = google.maps;
-    const map = new g.Map(el, {
-      center: state.pos || state.spots[0] || { lat: 35.68, lng: 139.76 }, zoom: 16,
-      mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false,
-    });
+    if (!el.isConnected) return;
+    const map = L.map(el, { zoomControl: false, attributionControl: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    }).addTo(map);
+    map.attributionControl.setPrefix(false);
     const slot = $("#map-card-slot");
-    const bounds = new g.LatLngBounds();
-    state.spots.forEach((sp, i) => {
-      const m = new g.Marker({
-        position: sp, map, title: sp.name,
-        label: { text: String(i + 1), color: "#FFFFFF", fontWeight: "700", fontSize: "14px" },
-        icon: { path: g.SymbolPath.CIRCLE, scale: 15, fillColor: "#B8402A", fillOpacity: 1, strokeColor: "#FFFFFF", strokeWeight: 3 },
-      });
-      bounds.extend(sp);
-      m.addListener("click", () => { slot.innerHTML = mapCardHtml(sp); });
+    // 同一個座標的景點合成一個圖釘（成田山境內有幾棟共用座標），點了列出全部
+    const groups = new Map();
+    state.spots.forEach((sp) => {
+      const k = `${sp.lat},${sp.lng}`;
+      groups.has(k) ? groups.get(k).push(sp) : groups.set(k, [sp]);
     });
-    map.addListener("click", () => { slot.innerHTML = ""; });
-    if (state.pos) {
-      new g.Circle({ map, center: state.pos, radius: NEAR, strokeColor: "#B8402A", strokeOpacity: .6, strokeWeight: 2, fillColor: "#B8402A", fillOpacity: .06 });
-      new g.Marker({
-        position: state.pos, map, title: "目前位置", zIndex: 999,
-        icon: { path: g.SymbolPath.CIRCLE, scale: 8, fillColor: "#2B6CB0", fillOpacity: 1, strokeColor: "#FFFFFF", strokeWeight: 4 },
-      });
-    } else if (state.spots.length > 1) {
-      map.fitBounds(bounds);
+    groups.forEach((list) => {
+      const n = list.length;
+      const icon = L.divIcon({ className: "pin" + (n > 1 ? " multi" : ""), html: n > 1 ? `<span>${n}</span>` : "<span></span>",
+        iconSize: n > 1 ? [30, 30] : [22, 22], iconAnchor: n > 1 ? [15, 15] : [11, 11] });
+      L.marker([list[0].lat, list[0].lng], { icon, title: list.map((sp) => sp.name).join("、") }).addTo(map)
+        .on("click", (e) => {
+          L.DomEvent.stopPropagation(e);
+          slot.innerHTML = n > 1
+            ? `<div class="map-multi"><p class="map-multi-head">這裡有 ${n} 個景點</p>${list.map((sp) => mapCardHtml(sp, true)).join("")}</div>`
+            : mapCardHtml(list[0]);
+        });
+    });
+    map.on("click", () => { slot.innerHTML = ""; });
+
+    // 目前位置：藍點＋附近範圍圈，走路時跟著移動
+    let me = null, ring = null;
+    const showMe = () => {
+      if (!state.pos) return;
+      const ll = [state.pos.lat, state.pos.lng];
+      if (!me) {
+        ring = L.circle(ll, { radius: NEAR, color: "#B8402A", weight: 2, opacity: .6, fillOpacity: .06, interactive: false }).addTo(map);
+        me = L.circleMarker(ll, { radius: 8, color: "#FFFFFF", weight: 4, fillColor: "#2B6CB0", fillOpacity: 1, interactive: false }).addTo(map);
+      } else { me.setLatLng(ll); ring.setLatLng(ll); }
+    };
+    // 開地圖時：人在景點附近（30 公里內）就對準自己，否則對準今天行程的景點
+    const nearest = state.pos ? Math.min(...state.spots.map((sp) => distance(state.pos, sp))) : Infinity;
+    if (nearest < 30000) {
+      map.setView([state.pos.lat, state.pos.lng], 16);
+    } else {
+      const ids = new Set(dayAreas(today().date).map((a) => a.id));
+      const pts = (state.spots.some((sp) => ids.has(sp.area)) ? state.spots.filter((sp) => ids.has(sp.area)) : state.spots)
+        .map((sp) => [sp.lat, sp.lng]);
+      map.fitBounds(pts, { padding: [40, 40], maxZoom: 16 });
+    }
+    showMe();
+    if (mapWatch !== null) navigator.geolocation.clearWatch(mapWatch);
+    mapWatch = null;
+    if (!testPos && "geolocation" in navigator) {
+      mapWatch = navigator.geolocation.watchPosition((p) => {
+        if (!el.isConnected) { navigator.geolocation.clearWatch(mapWatch); mapWatch = null; return; }
+        state.pos = { lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy };
+        state.posError = null;
+        showMe();
+      }, () => {}, { enableHighAccuracy: true, maximumAge: 10000 });
     }
     $("#map-me").onclick = async () => {
-      state.pos = null; state.posError = null;
-      await locate();
-      if (state.pos) map.panTo(state.pos);
+      if (!testPos) { state.pos = null; state.posError = null; await locate(); }
+      if (state.pos) { showMe(); map.setView([state.pos.lat, state.pos.lng], Math.max(map.getZoom(), 16)); }
+      else alert(state.posError || "暫時拿不到定位");
     };
   }
 
@@ -465,10 +504,10 @@
         </div>
         <div class="chips">${SPEEDS.map((s) => `<button class="chip dark" data-speed="${s}" aria-pressed="${s === speed}">${s.toFixed(s === 1 ? 1 : 2)}×</button>`).join("")}</div>
       </div>
-      ${sp.sections.length > 1 && hasStarts
-        ? `<div class="chips p-secs">${sp.sections.map((s, i) => `<button class="chip" data-sec="${i}" aria-pressed="false">${KINDS[s.kind] || s.kind}</button>`).join("")}</div>` : ""}
+      ${secGroups(sp).length > 1 && hasStarts
+        ? `<div class="chips p-secs">${secGroups(sp).map((g) => `<button class="chip" data-sec="${g.start}" data-end="${g.end}" aria-pressed="false">${KINDS[g.kind] || g.kind}</button>`).join("")}</div>` : ""}
       <div class="transcript">${sp.sections.map((s, i) => `<section class="t-card" data-i="${i}">
-        <div class="t-label">${KINDS[s.kind] || s.kind}</div>
+        ${i > 0 && sp.sections[i - 1].kind === s.kind ? "" : `<div class="t-label">${KINDS[s.kind] || s.kind}</div>`}
         ${s.text.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}
         ${s.sources?.length ? `<div class="t-src"><b>這段的來源</b>${s.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(srcLabel(u))}</a>`).join("")}</div>` : ""}
       </section>`).join("")}</div>
@@ -539,7 +578,7 @@
     if (dur) { seek.max = dur; $("#t-dur").textContent = fmtTime(dur); }
     if (!seek.dataset.drag) { seek.value = audio.currentTime; $("#t-cur").textContent = fmtTime(audio.currentTime); }
     const i = sectionAt(sp, audio.currentTime);
-    view.querySelectorAll("[data-sec]").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.sec === i)));
+    view.querySelectorAll("[data-sec]").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.sec <= i && i <= +b.dataset.end)));
     view.querySelectorAll(".t-card").forEach((s) => s.classList.toggle("current", +s.dataset.i === i));
     if (i !== lastSec && lastSec !== -1 && !audio.paused) {
       const el = view.querySelector(`.t-card[data-i="${i}"]`);

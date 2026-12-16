@@ -211,3 +211,11 @@ a.btn-line:hover { color: var(--text); }
 .nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
 a.card .meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 a.card:hover { color: var(--text); }
+
+/* Leaflet 地圖：景點編號圖釘 */
+.pin span { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; background: #B8402A; color: #FFF; font: 700 13px/1 system-ui, sans-serif; border: 3px solid #FFF; box-shadow: 0 1px 4px rgba(0, 0, 0, .3); box-sizing: border-box; }
+#map-canvas .leaflet-control-attribution { font-size: 10px; }
+.map-top, .map-card:not(.static), .map-multi { z-index: 1000; }
+.map-multi { position: absolute; left: 12px; right: 12px; bottom: 12px; max-height: 60%; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;
+  background: var(--surface); border-radius: 18px; padding: 12px; box-shadow: 0 6px 20px rgba(30, 34, 41, .18); }
+.map-multi-head { margin: 4px 4px 0; font-weight: 700; }

@@ -22,6 +22,7 @@ https://claude.ai/artifact/DMc9RhM1Q8Bh3DDxvGofqw （「2027 東京輕井澤行�
 | `scripts/research/nearby.py` | 列出某座標附近的維基百科條目（找候選景點） |
 | `scripts/research/wikifetch.py` | 抓日文維基百科條目的文字、座標、照片檔名 |
 | `scripts/research/commons_coords.py` | 維基百科沒座標時，從 Commons 分類找座標 |
+| `vendor/leaflet/` | 地圖函式庫 Leaflet 1.9.4（BSD 授權），地圖圖磚用 OpenStreetMap |
 | `.github/workflows/daily-media.yml` | 每天 UTC 08:37 自動產生語音、下載照片並 commit（只在 main 執行） |
 
 ## 做一個地區的流程
@@ -63,3 +64,4 @@ https://claude.ai/artifact/DMc9RhM1Q8Bh3DDxvGofqw （「2027 東京輕井澤行�
 - 1/29–1/30 成田 14 個（車站、表參道、藥師堂、羊羹資料館、新勝寺 9 棟各一篇、成田山公園）：稿子已寫好（2026/12/03），語音等 GitHub Actions。使用者說 AEON、書道美術館跳過。座標（2026/12/15 更新）：釋迦堂用 Commons 分類座標；藥師堂、羊羹資料館、總門、額堂、醫王殿用 Commons 照片的拍攝位置（可能差幾十公尺）。仁王門、大本堂、光明堂、平和大塔、三重塔仍暫用維基百科的新勝寺座標，表參道暫用羊羹資料館舊座標（Commons、文化廳資料庫都查不到；online.bunka.go.jp 被這個環境擋）。
 - 1/20 池袋、河口湖：使用者 2026/12/15 說跳過。
 - 2026/12/15：刪除台北測試假資料（test-a/b/c、tw-test）。
+- 2026/12/16：地圖分頁改用 Leaflet＋OpenStreetMap（不用 Google Maps 金鑰），會即時顯示目前位置；同座標的景點合成一個圖釘。同一分類分兩段寫的景點，標籤只顯示一次。
