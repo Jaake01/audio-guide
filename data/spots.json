@@ -4935,8 +4935,8 @@
       }
     ],
     "audio": "audio/karuizawa-kyukaru-ginza.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/karuizawa-kyukaru-ginza.webp",
+    "photo_credit": "663highland / GFDL / https://commons.wikimedia.org/wiki/File:Old_Karuizawa_ginza04s3200.jpg",
     "verified": false,
     "duration": 191.9,
     "photo_source": "Old_Karuizawa_ginza04s3200.jpg"
@@ -4973,8 +4973,8 @@
       }
     ],
     "audio": "audio/karuizawa-st-paul-church.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/karuizawa-st-paul-church.webp",
+    "photo_credit": "663highland / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:220930_St._Paul%27s_Catholic_Church_Karuizawa_Nagano_pref_Japan01s3.jpg",
     "verified": false,
     "duration": 100.3,
     "photo_source": "220930_St._Paul's_Catholic_Church_Karuizawa_Nagano_pref_Japan01s3.jpg"
@@ -5426,8 +5426,8 @@
       }
     ],
     "audio": "audio/narita-yokan-museum.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/narita-yokan-museum.webp",
+    "photo_credit": "katorisi / GFDL / https://commons.wikimedia.org/wiki/File:Narita-yokan-museum%2CNarita-city%2CJapan.JPG",
     "verified": false,
     "duration": 120.3,
     "photo_source": "Narita-yokan-museum,Narita-city,Japan.JPG"
