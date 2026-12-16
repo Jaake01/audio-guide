@@ -3989,8 +3989,8 @@
       }
     ],
     "audio": "audio/setagaya-shoin-jinja-dori.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/setagaya-shoin-jinja-dori.webp",
+    "photo_credit": "nesnad / CC BY 3.0 / https://commons.wikimedia.org/wiki/File:Shoin-jinja-Mae_stn_-_June_2_2018.jpg",
     "verified": false,
     "duration": 61.1,
     "photo_source": "Shoin-jinja-Mae_stn_-_June_2_2018.jpg"
@@ -4102,8 +4102,8 @@
       }
     ],
     "audio": "audio/setagaya-castle-ruins.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/setagaya-castle-ruins.webp",
+    "photo_credit": "Higa4 / CC0 / https://commons.wikimedia.org/wiki/File:Setagaya_Castle_Park_01.jpg",
     "verified": false,
     "duration": 68.2,
     "photo_source": "Setagaya_Castle_Park_01.jpg"
@@ -4140,8 +4140,8 @@
       }
     ],
     "audio": "audio/setagaya-hachimangu.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/setagaya-hachimangu.webp",
+    "photo_credit": "おにく / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Setagaya_hachimangu.JPG",
     "verified": false,
     "duration": 70.0,
     "photo_source": "Setagaya_hachimangu.JPG"
@@ -4220,8 +4220,8 @@
       }
     ],
     "audio": "audio/shimokitazawa-honda-theater.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shimokitazawa-honda-theater.webp",
+    "photo_credit": "Kamemaru2000 / GFDL / https://commons.wikimedia.org/wiki/File:Honda_theater_shimokitazawa_2009.JPG",
     "verified": false,
     "duration": 92.9,
     "photo_source": "Honda_theater_shimokitazawa_2009.JPG"
@@ -4397,8 +4397,8 @@
       }
     ],
     "audio": "audio/shibuya-scramble.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-scramble.webp",
+    "photo_credit": "Kakidai / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:2018_Shibuya_Crossing.jpg",
     "verified": false,
     "duration": 120.0,
     "photo_source": "2018_Shibuya_Crossing.jpg"
@@ -4443,8 +4443,8 @@
       }
     ],
     "audio": "audio/shibuya-myth-of-tomorrow.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-myth-of-tomorrow.webp",
+    "photo_credit": "Syced / CC0 / https://commons.wikimedia.org/wiki/File:Myth_of_Tomorrow.jpg",
     "verified": false,
     "duration": 153.0,
     "photo_source": "Myth_of_Tomorrow.jpg"
@@ -4528,8 +4528,8 @@
       }
     ],
     "audio": "audio/shibuya-center-gai.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-center-gai.webp",
+    "photo_credit": "ウィ貴公子 / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E8%A1%97_2026%E5%B9%B46%E6%9C%881%E6%97%A5%E3%81%AE%E6%B8%8B%E8%B0%B7_202606011451_IMG_7759.jpg",
     "verified": false,
     "duration": 103.4,
     "photo_source": "渋谷センター街_2026年6月1日の渋谷_202606011451_IMG_7759.jpg"
@@ -4605,8 +4605,8 @@
       }
     ],
     "audio": "audio/shibuya-konno-hachimangu.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/shibuya-konno-hachimangu.webp",
+    "photo_credit": "Rs1421 / GFDL / https://commons.wikimedia.org/wiki/File:KonnoHachiman-Shrine-00.jpg",
     "verified": false,
     "duration": 82.6,
     "photo_source": "KonnoHachiman-Shrine-00.jpg"
@@ -4856,8 +4856,8 @@
       }
     ],
     "audio": "audio/karuizawa-ohga-hall.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/karuizawa-ohga-hall.webp",
+    "photo_credit": "663highland / GFDL / https://commons.wikimedia.org/wiki/File:160730_Karuizawa_Ohga_Hall_Karuizawa_Nagano_pref_Japan01s3.jpg",
     "verified": false,
     "duration": 82.1,
     "photo_source": "160730_Karuizawa_Ohga_Hall_Karuizawa_Nagano_pref_Japan01s3.jpg"
@@ -4886,8 +4886,8 @@
       }
     ],
     "audio": "audio/karuizawa-shiraito-falls.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/karuizawa-shiraito-falls.webp",
+    "photo_credit": "Bernie Ongewe / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Shiraito_Falls_Karuizawa.jpg",
     "verified": false,
     "duration": 68.5,
     "photo_source": "Shiraito_Falls_Karuizawa.jpg"
@@ -5167,8 +5167,8 @@
       }
     ],
     "audio": "audio/naka-karuizawa-churches.mp3",
-    "photo": null,
-    "photo_credit": null,
+    "photo": "photos/naka-karuizawa-churches.webp",
+    "photo_credit": "663highland at Japanese Wikipedia / GFDL / https://commons.wikimedia.org/wiki/File:Ishinokyoukai01.jpg",
     "verified": false,
     "duration": 66.5,
     "photo_source": "Ishinokyoukai01.jpg"
