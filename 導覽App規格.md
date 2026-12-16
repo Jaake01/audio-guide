@@ -18,7 +18,7 @@
 |---|---|
 | App 形式 | PWA（可安裝到主畫面的網頁 App），不做原生 Android App |
 | 主機 | GitHub Pages（靜態網站） |
-| 地圖 | Google Maps JavaScript API（只用來顯示地圖和標記） |
+| 地圖 | Leaflet（放在 `vendor/leaflet`）＋ OpenStreetMap 圖磚，不需要金鑰（2026/12/16 使用者決定，取代 Google Maps JavaScript API） |
 | 定位 | 瀏覽器 Geolocation API，**只在 App 開著、螢幕亮著時**使用 |
 | 語音 | 出發前先轉成 mp3 檔放進 App，現場不用即時轉語音 |
 | 離線 | Service Worker（讓網頁離線也能開的機制）快取頁面、故事資料、mp3 |
@@ -162,8 +162,7 @@
 
 ## 7. 要先確認的事
 
-- [ ] Google Maps JavaScript API 是否需要綁定帳單帳戶、免費額度多少（開發前上官網確認）。
-- [ ] Maps API 金鑰要限制只能在自己的 GitHub Pages 網址使用（HTTP referrer 限制）。
+- [x] ~~Google Maps API 金鑰~~：改用 OpenStreetMap，不需要（2026/12/16）。
 - [ ] 選定的語音服務，免費額度夠不夠用（全部景點的總字數算出來後再確認）。
   - 2026/11/18 實測：`gemini-3.8-flash-tts` 免費方案**每天只有 10 次請求**（每個模型分開計算），另外還有每分鐘的限制。一個景點分三段就要 3 次，重做也算。
 - [ ] 手機上 mp3 全部快取後佔用多少空間。
