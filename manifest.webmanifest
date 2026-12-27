@@ -9,14 +9,50 @@
   "background_color": "#F5F3EE",
   "theme_color": "#F5F3EE",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "附近景點", "short_name": "附近", "url": "./#/nearby",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "今天行程", "short_name": "今天", "url": "./#/today",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "附近景點",
+      "short_name": "附近",
+      "url": "./#/nearby",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "今天行程",
+      "short_name": "今天",
+      "url": "./#/today",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "description": "走到哪、聽到哪：日本景點的歷史、傳說、八卦，離線也能聽。",
+  "categories": [
+    "travel",
+    "education"
   ]
 }
