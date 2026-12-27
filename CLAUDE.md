@@ -22,6 +22,7 @@ https://claude.ai/artifact/DMc9RhM1Q8Bh3DDxvGofqw （「2027 東京輕井澤行�
 | `scripts/research/nearby.py` | 列出某座標附近的維基百科條目（找候選景點） |
 | `scripts/research/wikifetch.py` | 抓日文維基百科條目的文字、座標、照片檔名 |
 | `scripts/research/commons_coords.py` | 維基百科沒座標時，從 Commons 分類找座標 |
+| `sw.js` | Service Worker：離線快取（頁面、資料、照片、語音、地圖圖磚）。**改了 `index.html`、`js/`、`css/` 要把 `VERSION` 加一** |
 | `vendor/leaflet/` | 地圖函式庫 Leaflet 1.9.4（BSD 授權），地圖圖磚用 OpenStreetMap |
 | `.github/workflows/daily-media.yml` | 每天 UTC 08:37 自動產生語音、下載照片並 commit（只在 main 執行） |
 
@@ -65,3 +66,4 @@ https://claude.ai/artifact/DMc9RhM1Q8Bh3DDxvGofqw （「2027 東京輕井澤行�
 - 1/20 池袋、河口湖：使用者 2026/12/15 說跳過。
 - 2026/12/15：刪除台北測試假資料（test-a/b/c、tw-test）。
 - 2026/12/16：地圖分頁改用 Leaflet＋OpenStreetMap（不用 Google Maps 金鑰），會即時顯示目前位置；同座標的景點合成一個圖釘。同一分類分兩段寫的景點，標籤只顯示一次。
+- 2026/12/27：全面優化（PR）：加上 Service Worker 離線收聽與「設定」頁下載、收聽進度（續播、聽過標記）、播完推薦下一個、導覽頁搜尋、故事頁重新設計（大圖、固定的段落列、來源收合）、地圖顯示名稱與步行導航、行程依街區分組。清單上不再顯示「未核對」（全部都是未核對，只是雜訊），故事頁底部改成一行說明。
